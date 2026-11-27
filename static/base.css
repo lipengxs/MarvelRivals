@@ -896,3 +896,25 @@ main {
         min-width: auto;
     }
 }
+
+/* Keep the existing Adsterra banner below the fixed navigation. */
+.adsterra-banner {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: calc(var(--adsterra-header-height, 80px) + 12px) 0 12px;
+    height: calc(var(--adsterra-header-height, 80px) + var(--adsterra-height, 60px) + 24px);
+    overflow: hidden;
+}
+
+.adsterra-banner__unit {
+    flex: 0 0 468px;
+    height: 60px;
+    transform: scale(var(--adsterra-scale, 1));
+    transform-origin: top center;
+}
+
+/* The banner already reserves the fixed header's space. */
+.adsterra-banner ~ main:not([class]) {
+    padding-top: 0;
+}

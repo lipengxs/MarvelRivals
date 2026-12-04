@@ -74,7 +74,7 @@
     </url>
     <url>
         <loc>https://marvelrivals.net/guides/rivals-tracker</loc>
-        <lastmod>2026-10-04</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -402,4 +402,7 @@
     <url><loc>https://marvelrivals.net/team-composer</loc><lastmod>2026-07-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://marvelrivals.net/patches/official-source-review-2026-07</loc><lastmod>2026-07-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://marvelrivals.net/patches/20260723-patch-notes</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://marvelrivals.net/related-games</loc><lastmod>2026-10-14</lastmod></url></urlset>
+<url><loc>https://marvelrivals.net/related-games</loc><lastmod>2026-10-14</lastmod></url><url><loc>https://marvelrivals.net/guides/marvel-rivals-player-stats</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://marvelrivals.net/guides/marvel-rivals-match-history</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://marvelrivals.net/play/last-slot/</loc><lastmod>2026-12-03</lastmod></url>
+</urlset>

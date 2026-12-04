@@ -1,601 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Marvel Rivals Tracker | Stats, Data &amp; Team Decisions Guide</title>
-        <meta name="description" content="Independent Marvel Rivals tracker guide for stats, patch context, source labels and team decisions. No live account lookup or real-time match tracking.">
-        <meta property="og:locale" content="en_US"/>
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Marvel Rivals Tracker | Stats, Data &amp; Team Decisions Guide"/>
-        <meta property="og:description" content="Independent Marvel Rivals tracker guide for stats, patch context, source labels and team decisions. No live account lookup or real-time match tracking."/>
-        <meta property="og:url" content="https://marvelrivals.net/guides/rivals-tracker"/>
-        <meta property="og:image" content="https://marvelrivals.net/static/logo.png">
-        <meta property="og:site_name" content="Marvel Rivals"/>
-        <link rel="canonical" href="https://marvelrivals.net/guides/rivals-tracker"/>
-        <script type="application/ld+json">
-        [{"@context":"https://schema.org","@type":"WebPage","name":"Marvel Rivals Tracker | Stats, Data & Team Decisions Guide","url":"https://marvelrivals.net/guides/rivals-tracker","description":"Independent Marvel Rivals tracker guide for stats, patch context, source labels and team decisions. No live account lookup or real-time match tracking."},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://marvelrivals.net/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://marvelrivals.net/guides/heroes-guides"},{"@type":"ListItem","position":3,"name":"Marvel Rivals Tracker","item":"https://marvelrivals.net/guides/rivals-tracker"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a Marvel Rivals tracker?","acceptedAnswer":{"@type":"Answer","text":"A Marvel Rivals tracker can mean a stats dashboard, a patch-aware research page, or a third-party profile tool. Check the provider's mode, platform, patch, rank range, sample and privacy scope before treating a number as useful evidence. This site provides research guidance, not live account tracking."}},{"@type":"Question","name":"Is there a Marvel Rivals stats tracker on this site?","acceptedAnswer":{"@type":"Answer","text":"This site does not operate a live Marvel Rivals stats tracker, account lookup or match-history service. It explains how to evaluate a third-party stat and turn it into a bounded team decision."}},{"@type":"Question","name":"Can a Marvel Rivals tracker show live match data?","acceptedAnswer":{"@type":"Answer","text":"Tracker availability and live coverage depend on the provider. Check the provider's current page for supported modes, platforms, patch scope and privacy terms; this independent guide does not operate a live match tracker."}},{"@type":"Question","name":"Why can Marvel Rivals tracker stats differ?","acceptedAnswer":{"@type":"Answer","text":"A figure can vary by patch, platform, mode, rank range, sample size and collection period. A number without these labels should not be used as a current performance conclusion."}},{"@type":"Question","name":"Is it safe to connect an account to a Marvel Rivals tracker?","acceptedAnswer":{"@type":"Answer","text":"Review the provider, permissions and privacy policy before connecting an account. Do not grant unrelated permissions, and remember that this site does not request game accounts, authorization tokens or match-history data."}}]}]
-        </script>
-        <link rel="icon" href="/static/favicon.ico" sizes="32x32"/>
-        <link rel="stylesheet" href="/static/base.css?v=0.9">
-        <meta name="indexnow-key" content="B362957FC36C5EDDD6079B6D78330424"/> 
-        <!-- Microsoft Validation -->
-        <meta name="msvalidate.01" content="B362957FC36C5EDDD6079B6D78330424">
-        <!-- Google Analytics -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJYFN6CYK8"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-NJYFN6CYK8');
-        </script>
-        <style>
-            .tracker-versions {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 30px;
-                margin: 40px 0;
-            }
-
-            .version-card {
-                background: #f8f9fa;
-                border-radius: 10px;
-                padding: 20px;
-                text-align: center;
-                display: flex;
-                flex-direction: column;
-                height: 100%;
-            }
-
-            .version-card h2 {
-                margin-bottom: 20px;
-                color: #333;
-                font-size: 24px;
-            }
-
-            .img-container {
-                width: 100%;
-                height: 300px;
-                overflow: hidden;
-                border-radius: 8px;
-                margin: 0 auto 20px;
-                box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            }
-
-            .tracker-img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                object-position: center;
-                transition: transform 0.3s ease;
-            }
-
-            .img-container:hover .tracker-img {
-                transform: scale(1.05);
-            }
-
-            .version-details {
-                flex-grow: 1;
-                display: flex;
-                flex-direction: column;
-                justify-content: space-between;
-                gap: 20px;
-            }
-
-            .version-details p {
-                margin: 0;
-                color: #666;
-                line-height: 1.5;
-            }
-
-            .download-button, .visit-button {
-                display: inline-block;
-                padding: 12px 24px;
-                background: #007bff;
-                color: white;
-                text-decoration: none;
-                border-radius: 5px;
-                transition: background-color 0.3s ease;
-                font-weight: 500;
-            }
-
-            .download-button:hover, .visit-button:hover {
-                background: #0056b3;
-            }
-
-            @media (max-width: 768px) {
-                .tracker-versions {
-                    grid-template-columns: 1fr;
-                }
-
-                .img-container {
-                    height: 250px;
-                }
-            }
-
-            /* Stats Dashboard Styles */
-            .stats-dashboard {
-                margin: 60px 0;
-            }
-
-            .stats-grid {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 30px;
-            }
-
-            .stat-card {
-                background: #fff;
-                border-radius: 10px;
-                padding: 25px;
-                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            }
-
-            .stat-card h3 {
-                color: #333;
-                margin-bottom: 20px;
-                font-size: 20px;
-            }
-
-            .hero-stats {
-                margin-top: 20px;
-            }
-
-            .hero-stat {
-                margin: 15px 0;
-            }
-
-            .hero-name {
-                display: block;
-                margin-bottom: 8px;
-                color: #444;
-                font-weight: 500;
-            }
-
-            .progress-bar {
-                background: #eee;
-                height: 20px;
-                border-radius: 10px;
-                position: relative;
-                overflow: hidden;
-            }
-
-            .progress {
-                background: linear-gradient(90deg, #007bff, #00a0ff);
-                height: 100%;
-                border-radius: 10px;
-                transition: width 0.3s ease;
-            }
-
-            .percentage {
-                position: absolute;
-                right: 10px;
-                top: 50%;
-                transform: translateY(-50%);
-                font-size: 0.9em;
-                color: #333;
-                font-weight: 500;
-            }
-
-            /* Features Section Styles */
-            .features {
-                margin: 60px 0;
-                padding: 40px 0;
-                background: #f8f9fa;
-            }
-
-            .features h2 {
-                text-align: center;
-                margin-bottom: 40px;
-                color: #333;
-                font-size: 28px;
-            }
-
-            .features-grid {
-                display: grid;
-                grid-template-columns: repeat(3, 1fr);
-                gap: 30px;
-            }
-
-            .feature-card {
-                background: #fff;
-                border-radius: 10px;
-                padding: 25px;
-                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-                transition: transform 0.3s ease;
-            }
-
-            .feature-card:hover {
-                transform: translateY(-5px);
-            }
-
-            .feature-card h3 {
-                color: #333;
-                margin-bottom: 20px;
-                font-size: 20px;
-            }
-
-            .feature-card ul {
-                list-style: none;
-                padding: 0;
-                margin: 0;
-            }
-
-            .feature-card li {
-                margin: 12px 0;
-                padding-left: 25px;
-                position: relative;
-                color: #666;
-                line-height: 1.5;
-            }
-
-            .feature-card li:before {
-                content: "✓";
-                color: #007bff;
-                position: absolute;
-                left: 0;
-                font-weight: bold;
-            }
-
-            @media (max-width: 992px) {
-                .features-grid {
-                    grid-template-columns: repeat(2, 1fr);
-                }
-            }
-
-            @media (max-width: 768px) {
-                .stats-grid,
-                .features-grid {
-                    grid-template-columns: 1fr;
-                }
-
-                .stat-card,
-                .feature-card {
-                    padding: 20px;
-                }
-            }
-
-            .mode-grid {
-                display: grid;
-                grid-template-columns: repeat(3, 1fr);
-                gap: 30px;
-                margin: 40px 0;
-            }
-
-            .mode-card {
-                background: #fff;
-                border-radius: 10px;
-                padding: 25px;
-                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            }
-
-            .mode-card h3 {
-                color: #333;
-                margin-bottom: 20px;
-                font-size: 20px;
-                border-bottom: 2px solid #007bff;
-                padding-bottom: 10px;
-            }
-
-            .mode-card ul {
-                list-style: none;
-                padding: 0;
-            }
-
-            .mode-card li {
-                margin: 12px 0;
-                padding-left: 25px;
-                position: relative;
-                color: #666;
-            }
-
-            .mode-card li:before {
-                content: "•";
-                color: #007bff;
-                position: absolute;
-                left: 8px;
-                font-weight: bold;
-            }
-
-            @media (max-width: 992px) {
-                .mode-grid {
-                    grid-template-columns: repeat(2, 1fr);
-                }
-            }
-
-            @media (max-width: 768px) {
-                .mode-grid {
-                    grid-template-columns: 1fr;
-                }
-            }
-
-            .tracker-faq { margin: 60px 0; }
-            .tracker-faq details { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; margin: 12px 0; padding: 16px 18px; }
-            .tracker-faq summary { cursor: pointer; color: #1d3557; font-weight: 700; }
-            .tracker-faq p { color: #4b5563; line-height: 1.65; margin: 14px 0 2px; }
-            .scope-card { background:#eef7ff; border-left:4px solid #2676c8; padding:18px 20px; margin:24px 0; }
-            .scope-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:14px; }
-            .scope-grid div { background:#fff; border:1px solid #d9e7f5; border-radius:6px; padding:12px; }
-            .scope-grid dt { font-weight:700; color:#1d3557; font-size:.82rem; }
-            .scope-grid dd { margin:4px 0 0; color:#4b5563; }
-            .decision-cta { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 24px; }
-            .decision-cta a { background:#1d3557; color:#fff; padding:10px 14px; border-radius:5px; text-decoration:none; }
-            @media (max-width:768px) { .scope-grid { grid-template-columns:repeat(2,1fr); } }
-        </style>
-    <link rel="stylesheet" href="/static/game-discovery.css"></head>
-    <body>
-        
-        <header>
-            <div class="container">
-                <nav>
-                    <div class="logo">
-                        <img src="https://marvelrivals.net/static/logo.png" alt="Marvel Rivals Logo">
-                    </div>
-                    <ul>
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/heroes/">Heroes</a></li>
-                        <li><a href="/hero-team">Hero Teams</a></li>
-                        <li class="dropdown">
-                            <a href="/guides/heroes-guides" class="dropdown-toggle">Guides</a>
-                            <ul class="dropdown-menu">
-                                <li><a href="/guides/heroes-guides">Heroes Guides</a></li>
-                                <li><a href="/guides/rivals-tracker">Rivals Tracker</a></li>
-                                <li><a href="/guides/video-guides">Video Guides</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="/news" >News</a></li>
-                        <li><a href="/download"  class="download-btn">Download</a></li>
-                    </ul>
-                    <div class="mobile-menu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </nav>
-            </div>
-        </header>
-        <aside class="adsterra-banner" aria-label="Advertisement">
-            <div class="adsterra-banner__unit">
-                <script src="/static/adsterra-banner.js"></script>
-                <script type="text/javascript">
-                    atOptions = {
-                        'key': 'e371e526578fca5481ea1fd0dd0b78f6',
-                        'format': 'iframe',
-                        'height': 60,
-                        'width': 468,
-                        'params': {}
-                    };
-                </script>
-                <script type="text/javascript" src="//www.highperformanceformat.com/e371e526578fca5481ea1fd0dd0b78f6/invoke.js"></script>
-            </div>
-        </aside>
-
-        <main>
-            <div class="container">
-                <section class="hero-section">
-                    <h1>Marvel Rivals Tracker: Stats, Data &amp; Team Decisions</h1>
-                    <p class="subtitle">An independent guide to evaluating Marvel Rivals tracker stats, data scope, and patch context before making a hero or team decision.</p>
-                </section>
-
-                <section class="intro-section">
-                    <p><strong>Research boundary:</strong> this page does not provide live tracker data, an account lookup, login, data collection, or a live-stat promise. Treat any third-party figure as a reference snapshot and check the provider's stated patch, mode, platform, rank range, sample, collection period, and privacy terms before relying on it.</p>
-                </section>
-
-                <section class="stats-dashboard tracker-answer" aria-labelledby="tracker-answer-title">
-                    <h2 id="tracker-answer-title">What does a Marvel Rivals tracker actually tell you?</h2>
-                    <div class="stats-grid">
-                        <div class="stat-card"><h3>Stats are context, not a tier list</h3><p>A pick rate, win rate, rank or tier label only describes the population and time window measured by that provider. It does not prove that one hero is universally best for every mode, rank or team.</p></div>
-                        <div class="stat-card"><h3>Use data to test one team question</h3><p>Start with a missing job—space, protection, healing, objective pressure or a safe reset—then compare source scope before changing your lineup. Record the patch and mode with your own result.</p></div>
-                        <div class="stat-card"><h3>Where to continue</h3><p>Use the <a href="/season/data-sources" data-analytics-event="status_page_view">data-source policy</a> for scope checks, <a href="/guides/ranked-team-comps" data-analytics-event="guide_hub_click">ranked team notes</a> for role decisions, and <a href="/heroes/" data-analytics-event="hero_profile_open">verified hero profiles</a> for source-linked ability context.</p></div>
-                    </div>
-                </section>
-
-                <section class="scope-card" aria-labelledby="scope-title">
-                    <h2 id="scope-title">Check the data scope before using a stat</h2>
-                    <p>A number without its scope is not a current recommendation. Record these fields before comparing providers or changing a team plan.</p>
-                    <dl class="scope-grid">
-                        <div><dt>Patch / version</dt><dd>Required for every comparison</dd></div>
-                        <div><dt>Mode</dt><dd>Ranked, Quick Play, or event</dd></div>
-                        <div><dt>Rank range</dt><dd>Do not generalize across skill bands</dd></div>
-                        <div><dt>Platform</dt><dd>Coverage may differ by platform</dd></div>
-                        <div><dt>Sample size</dt><dd>Small samples need caution</dd></div>
-                        <div><dt>Collection period</dt><dd>Record start and end dates</dd></div>
-                        <div><dt>Last reviewed</dt><dd>Confirm this page's review date</dd></div>
-                        <div><dt>Source URL</dt><dd>Prefer a traceable first-party record</dd></div>
-                    </dl>
-                </section>
-                <nav class="decision-cta" aria-label="Decision next steps">
-                    <a href="/season/" data-analytics-event="status_page_view">Season Hub</a>
-                    <a href="/heroes/" data-analytics-event="hero_profile_open">Verified Heroes</a>
-                    <a href="/team-composer" data-analytics-event="team_composer_open">Team Composer</a>
-                    <a href="/guides/thebes-map-guide" data-analytics-event="guide_hub_click">Map Guide</a>
-                </nav>
-
-                <!-- Existing ad unit: kept after the tracker research boundary. -->
-
-
-                <section class="tracker-versions">
-                    <div class="version-card desktop">
-                        <h2>Historical desktop tracker reference</h2>
-                        <div class="img-container">
-                            <img src="../static/images/rivals-desk.jpg" alt="Historical third-party desktop tracker interface screenshot; not current live data" class="tracker-img" loading="lazy" decoding="async">
-                        </div>
-                        <div class="version-details">
-                            <p>This historical screenshot is included only to explain the type of dashboard a third-party product may show. It is not live data or an endorsement. This guide does not distribute desktop tracker software; verify the publisher, permissions, privacy policy and current game-policy compatibility before installing any external tool.</p>
-                            <span class="download-button" aria-disabled="true">No software download hosted here</span>
-                        </div>
-                    </div>
-
-                    <div class="version-card web">
-                        <h2>Third-party web dashboard reference</h2>
-                        <div class="img-container">
-                            <img src="../static/images/rivals-website.jpg" alt="Historical third-party web tracker interface screenshot; not current live data" class="tracker-img" loading="lazy" decoding="async">
-                        </div>
-                        <div class="version-details">
-                            <p>This site does not operate a web-based tracker. If you choose to visit a third-party provider, review its current coverage, source methodology and privacy terms before using any statistic.</p>
-                            <a target="_blank" rel="noopener noreferrer" href="https://rivalsmeta.com/" class="visit-button" data-analytics-event="third_party_tracker_click">Open third-party tracker</a>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="stats-dashboard">
-                    <h2>How to Read a Marvel Rivals Tracker</h2>
-                    <div class="stats-grid">
-                        <div class="stat-card win-rates">
-                            <h3>Start With the Sample</h3>
-                            <p>A win rate, pick rate, or tier label is meaningful only when the tracker states its patch, platform, mode, rank range, sample size, and collection period. A figure without those labels is a conversation starter, not a recommendation.</p>
-                            <p>Before changing heroes because of a number, check whether it describes the mode and skill range you actually play.</p>
-                        </div>
-                        <div class="stat-card pick-rates">
-                            <h3>Turn Data Into One Test</h3>
-                            <p>Use one tracker finding to form a small question: does a different role solve the team’s missing job, can you survive the same opening, or can the group contest an objective more reliably?</p>
-                            <p>Test one change at a time, then keep personal observations separate from confirmed public data. See the <a href="/guides/hero-role-guide">hero role guide</a> and <a href="/guides/team-composition">team composition guide</a> for a practical decision framework.</p>
-                        </div>
-                    </div>
-                    <p class="intro-section"><strong>Update policy:</strong> this page intentionally does not publish an undated tier list or permanent hero ranking. Add a named stat only with its source URL, patch or collection date, scope, and review date.</p>
-                </section>
-                <section class="stats-dashboard">
-                    <h2>Turn a Tracker Question Into a Season Decision</h2>
-                    <div class="stats-grid">
-                        <div class="stat-card win-rates"><h3>1. Check the scope</h3><p>Confirm patch, mode, platform, rank range, sample size, and collection period. If one is missing, do not treat the figure as advice.</p></div>
-                        <div class="stat-card pick-rates"><h3>2. Check the team job</h3><p>Use the result to ask one bounded question about pressure, space, protection, objective control, or a reset—not which hero is universally “best.”</p></div>
-                        <div class="stat-card win-rates"><h3>3. Review a source-linked next step</h3><p><a href="/season/" data-analytics-event="season_hub_view">Season Hub</a> · <a href="/team-composer" data-analytics-event="team_composer_open">Team Composer</a> · <a href="/heroes/" data-analytics-event="hero_decision_open">hero decision cards</a></p></div>
-                    </div>
-                </section>
-
-                <section class="tracker-faq" aria-labelledby="tracker-faq-title">
-                    <h2 id="tracker-faq-title">Marvel Rivals tracker FAQ</h2>
-                    <details><summary>Can a Marvel Rivals tracker show live match data?</summary><p>Live coverage is a provider feature, not a promise this guide can make. Before relying on a tool, check its current supported modes, platforms, patch scope, update timing and privacy terms. This site does not operate a live-match tracker or receive match data.</p></details>
-                    <details><summary>How do you check character rank or proficiency in Marvel Rivals?</summary><p>Start with the current in-game profile or official leaderboard options when they are available. If you use an external lookup, verify that it supports your platform and mode and explains what its rank or proficiency field means. This guide does not look up player accounts, profiles or match history.</p></details>
-                    <details><summary>What Marvel Rivals stats are useful for a team decision?</summary><p>Use a stat only after confirming its patch, mode, platform, rank range, sample size and collection period. Then turn it into one testable question—such as whether the team needs clearer objective coverage or a safer reset—rather than treating it as a permanent hero ranking.</p></details>
-                    <details><summary>Why can Marvel Rivals tracker stats differ between sites?</summary><p>Providers can observe different populations and time periods. A number may change with the patch, platform, mode, rank range, sample and collection date. If those labels are missing, treat the number as unverified context rather than advice.</p></details>
-                    <details><summary>Is it safe to connect an account to a Marvel Rivals tracker?</summary><p>Review the provider, requested permissions and privacy policy before connecting an account. Do not grant unrelated permissions. Marvel Rivals Independent Fan Guide does not request game credentials, authorization tokens or match-history data.</p></details>
-                    <p><a href="/season/data-sources">Read the decision-data policy</a> · <a href="/guides/ranked-team-comps">Use the ranked team-composition playbook</a></p>
-                </section>
-
-                <section class="game-modes">
-                    <h2>Questions a Tracker May Help You Frame</h2>
-                    <div class="mode-grid">
-                        <div class="mode-card">
-                            <h3>Competitive</h3>
-                            <ul>
-                                <li>Whether a stated rank range matches your own</li>
-                                <li>Whether a source identifies its patch and sample</li>
-                                <li>Whether a role change addresses one team need</li>
-                                <li>Whether platform scope is disclosed</li>
-                            </ul>
-                        </div>
-                        <div class="mode-card">
-                            <h3>Quick Play</h3>
-                            <ul>
-                                <li>Whether the data actually covers Quick Play</li>
-                                <li>How a popularity figure was collected</li>
-                                <li>Whether a map label includes mode and patch</li>
-                                <li>Which team question to test next</li>
-                            </ul>
-                        </div>
-                        <div class="mode-card">
-                            <h3>Tournament</h3>
-                            <ul>
-                                <li>Which event, ruleset and date a claim covers</li>
-                                <li>Whether a tournament result generalizes to ranked play</li>
-                                <li>Whether bans, picks and sample size are published</li>
-                                <li>What remains an editorial interpretation</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="features">
-                    <h2>What to Check Before Using a Tracker</h2>
-                    <div class="features-grid">
-                        <div class="feature-card">
-                            <h3>Data Coverage</h3>
-                            <ul>
-                                <li>Which modes and platforms are covered</li>
-                                <li>How often the provider updates its data</li>
-                                <li>Whether sample size and patch version are visible</li>
-                                <li>How the provider handles account data</li>
-                            </ul>
-                        </div>
-                        <div class="feature-card">
-                            <h3>Account and privacy boundary</h3>
-                            <ul>
-                                <li>This site does not collect game accounts, match history, or authorization tokens</li>
-                                <li>Check a provider’s current privacy policy before connecting an account</li>
-                                <li>Do not assume a provider covers every platform or mode</li>
-                                <li>Leave a service that requests unrelated permissions</li>
-                            </ul>
-                        </div>
-                        <div class="feature-card">
-                            <h3>Decision review</h3>
-                            <ul>
-                                <li>Test one role or communication change at a time</li>
-                                <li>Use Team Composer for explainable role coverage</li>
-                                <li>Check the official version before applying old advice</li>
-                                <li>Keep personal observations separate from public data</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-            </div>
-        </main>
-
-        <footer>
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-logo">
-                        <img src="https://marvelrivals.net/static/logo.png" alt="Marvel Rivals Logo">
-                        <div class="social-links">
-                            <a href="https://discord.gg/marvelrivals" target="_blank" rel="noopener noreferrer" aria-label="Discord">
-                                <svg viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="footer-links">
-                        <div class="footer-column">
-                            <h3>Game</h3>
-                            <ul>
-                                <li><a href="/">Home</a></li>
-                                <li><a href="/download" target="_blank" rel="noopener noreferrer">Download</a></li>
-                                <li><a href="/news" >News</a></li>
-                            </ul>
-                        </div>
-                        <div class="footer-column">
-                            <h3>Heroes</h3>
-                            <ul>
-                                <li><a href="/heroes/">Heroes List</a></li>
-                                <li><a href="/hero-team">Hero Teams</a></li>
-                            </ul>
-                        </div>
-                        <div class="footer-column">
-                            <h3>Guides</h3>
-                            <ul>
-                                <li><a href="/guides/heroes-guides">Heroes Guides</a></li>
-                                <li><a href="/guides/rivals-tracker">Rivals Tracker</a></li>
-                                <li><a href="/guides/video-guides">Video Guides</a></li>
-                            </ul>
-                        </div>
-                        <div class="footer-column">
-                            <h3>Legal</h3>
-                            <ul>
-                                <li><a href="/privacy-policy">Privacy Policy</a></li>
-                                <li><a href="/terms-of-service">Terms of Service</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="footer-bottom">
-                    <p>© 2026 Marvel Rivals Fan Guide. Game names, media, and trademarks belong to their respective owners.</p>
-                </div>
-            </div>
-        <div class="gd-footer"><a href="/related-games">Explore More Games</a></div></footer>
-    <script>
-        document.querySelectorAll('[data-analytics-event]').forEach(function (link) {
-            link.addEventListener('click', function () {
-                if (typeof gtag === 'function') gtag('event', link.dataset.analyticsEvent);
-            });
-        });
-    </script>
-    </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marvel Rivals Tracker Guide: Player Stats &amp; Match History</title>
+<meta name="description" content="Find a Marvel Rivals tracker, look up player stats and open match history. Browser-tested steps, privacy fixes and honest tool coverage.">
+<link rel="canonical" href="https://marvelrivals.net/guides/rivals-tracker">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marvel Rivals Tracker Guide: Player Stats &amp; Match History">
+<meta property="og:description" content="Find a Marvel Rivals tracker, look up player stats and open match history. Browser-tested steps, privacy fixes and honest tool coverage.">
+<meta property="og:url" content="https://marvelrivals.net/guides/rivals-tracker">
+<meta property="og:image" content="https://marvelrivals.net/static/logo.png">
+<link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/player-guide.css">
+<script src="/static/site-analytics.js">
+</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Marvel Rivals Tracker Guide: Player Stats & Match History", "url": "https://marvelrivals.net/guides/rivals-tracker", "description": "Find a Marvel Rivals tracker, look up player stats and open match history. Browser-tested steps, privacy fixes and honest tool coverage.", "dateModified": "2026-12-03"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marvelrivals.net/"}, {"@type": "ListItem", "position": 2, "name": "Tracker guide", "item": "https://marvelrivals.net/guides/rivals-tracker"}]}]</script>
+</head>
+<body class="player-guide">
+<a class="skip" href="#answer">Skip to answer</a>
+<header class="pg-head">
+<a class="pg-brand" href="/">MR<span> / </span>RIVALS<small>INDEPENDENT FAN GUIDE</small>
+</a>
+<nav aria-label="Main">
+<a href="/heroes/">Heroes</a>
+<a href="/guides/rivals-tracker" aria-current="page">Tracker help</a>
+<a href="/play/last-slot/">Last Slot ↗</a>
+</nav>
+</header>
+<main>
+<div class="pg-breadcrumb">
+<a href="/">Home</a> / <a href="/guides/rivals-tracker">Tracker help</a>
+</div>
+<section id="answer" class="pg-intro">
+<p class="pg-eyebrow">TOOLS / VERIFIED ROUTES</p>
+<h1>Marvel Rivals Tracker</h1>
+<p class="pg-deck">Find a player. Read the right stats. Know what is missing.</p>
+<p class="answer">Use a third-party tracker to search a player and view available stats. This independent fan site explains the steps; the buttons below open the provider’s website.</p>
+<div class="pg-buttons">
+<a class="button" href="https://tracker.gg/marvel-rivals" target="_blank" rel="noopener noreferrer" data-analytics-event="tracker_tool_open" data-provider="tracker_gg">Open third-party Tracker.gg ↗</a>
+<a class="button" href="https://rivalsmeta.com/" target="_blank" rel="noopener noreferrer" data-analytics-event="tracker_tool_open" data-provider="rivalsmeta">Open third-party RivalsMeta ↗</a>
+</div>
+<p class="reviewed">Browser checked <time datetime="2026-12-03">December 3, 2026</time> · Free browser pages viewed without sign-in · Coverage can change</p>
+</section>
+<nav class="pg-jump" aria-label="On this page">
+<a href="#tools">Tools</a>
+<a href="#lookup">Lookup steps</a>
+<a href="#troubleshooting">Troubleshooting</a>
+<a href="#hero-stats">Hero stats</a>
+</nav>
+<div class="task-cards">
+<a href="/guides/marvel-rivals-player-stats" data-analytics-event="tracker_guide_click">
+<span>01 /</span>
+<h3>Find player stats →</h3>
+<p>Find a player, select a mode and read the profile.</p>
+</a>
+<a href="/guides/marvel-rivals-match-history" data-analytics-event="tracker_guide_click">
+<span>02 /</span>
+<h3>Find match history →</h3>
+<p>Open match records and understand privacy messages.</p>
+</a>
+<a href="#hero-stats" data-analytics-event="tracker_guide_click">
+<span>03 /</span>
+<h3>Check hero stats →</h3>
+<p>Compare the same hero, mode and season.</p>
+</a>
+</div>
+<aside class="tracker-ad" aria-label="Advertisement">
+<span>ADVERTISEMENT</span>
+<iframe src="/static/tracker-ad.html" title="Advertisement" loading="lazy">
+</iframe>
+</aside>
+<section id="tools" class="guide-section">
+<h2>Choose a tool by what we checked</h2>
+<p>Browser checks on <time datetime="2026-12-03">December 3, 2026</time>. These are observed capabilities, not a promise of complete or live coverage.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Verified tracker capabilities, scroll horizontally">
+<table>
+<caption>Third-party tool verification</caption>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Lookup &amp; profile</th>
+<th>Platform coverage</th>
+<th>Match history</th>
+<th>Sign-in &amp; check date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+<a href="https://tracker.gg/marvel-rivals" target="_blank" rel="noopener noreferrer" data-analytics-event="tracker_tool_open" data-provider="tracker_gg">Tracker.gg ↗</a>
+</th>
+<td>In-game name / UID search. A public UID search reached its profile.</td>
+<td>PC, PSN and Xbox leaderboard examples visible. Complete per-mode coverage not verified. Optional desktop app: Windows PC, not console.</td>
+<td>Matches tab verified. The tested profile’s matches were private; public-history depth and refresh interval not verified.</td>
+<td>Browser profile viewed without sign-in.<br>2026-12-03</td>
+</tr>
+<tr>
+<th>
+<a href="https://rivalsmeta.com/" target="_blank" rel="noopener noreferrer" data-analytics-event="tracker_tool_open" data-provider="rivalsmeta">RivalsMeta ↗</a>
+</th>
+<td>UID help and player search visible. Leaderboard → profile verified; search-field lookup completion not verified.</td>
+<td>Complete PC / console and mode support not verified.</td>
+<td>Profile’s privacy message verified. Public-history depth and refresh interval not verified.</td>
+<td>Public profile viewed without sign-in.<br>2026-12-03</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small">Need a desktop overlay? Read <a href="https://tracker.gg/marvel-rivals/app" target="_blank" rel="noopener noreferrer">the publisher’s app explanation</a> before installing. The browser route above works without a download.</p>
+</section>
+<section id="lookup" class="guide-section">
+<h2>From player ID to a useful profile</h2>
+<ol class="steps">
+<li>
+<strong>Find your UID.</strong> RivalsMeta’s help points to Career Overview or the bottom-left of the game screen. Confirm the label in your current client; copy the UID exactly.</li>
+<li>
+<strong>Open Tracker.gg’s Marvel Rivals page.</strong> Use “Enter In-Game Name or UID”, enter the identifier and choose the matching profile. Our UID search reached a profile in the browser.</li>
+<li>
+<strong>Check identity and filters.</strong> Confirm the displayed player, then select the relevant season and mode. A similar display name alone does not establish the right player.</li>
+<li>
+<strong>Choose the task.</strong> Overview shows summary fields; Matches opens the history section. If the service says the matches are private, treat the history as unavailable.</li>
+</ol>
+<p>
+<a href="/guides/marvel-rivals-player-stats" data-analytics-event="tracker_guide_click">Full player stats walkthrough →</a> · <a href="/guides/marvel-rivals-match-history" data-analytics-event="tracker_guide_click">Match history walkthrough →</a>
+</p>
+<figure class="lookup-diagram">
+<div>
+<b>01</b> UID / name</div>
+<span>→</span>
+<div>
+<b>02</b> Correct profile</div>
+<span>→</span>
+<div>
+<b>03</b> Season + mode</div>
+<span>→</span>
+<div>
+<b>04</b> Overview / Matches</div>
+<figcaption>Navigation diagram, not a screenshot. Verified browser route: December 3, 2026.</figcaption>
+</figure>
+</section>
+<section id="troubleshooting" class="guide-section">
+<h2>Tracker not working? Start with the message.</h2>
+<dl class="troubleshooting">
+<div>
+<dt>No matching player</dt>
+<dd>Check the copied UID for spaces or missing digits. Confirm the name in the current game client. If a name is ambiguous, try the exact UID. A failed search is not proof the player has no account.</dd>
+</div>
+<div>
+<dt>“Matches are private”</dt>
+<dd>Both reviewed tools displayed privacy restrictions for our sample player. The account owner can review current in-game settings. We have not verified a fixed settings-menu path or a way to recover restricted history.</dd>
+</div>
+<div>
+<dt>The profile loads, but recent matches are missing</dt>
+<dd>Check the selected season and mode first. Collection delays and provider coverage may affect availability, but no fixed refresh interval was verified. Compare with your in-game record and the provider’s own notices.</dd>
+</div>
+<div>
+<dt>PC works, console does not</dt>
+<dd>Platform completeness was not verified. Check the provider’s current support statement. Do not assume a Windows desktop overlay also works on console.</dd>
+</div>
+<div>
+<dt>The site itself will not open</dt>
+<dd>Try the normal browser page and inspect any displayed error. Automated access to Tracker.gg was restricted during our check, while its browser page opened successfully. This alone does not establish an outage.</dd>
+</div>
+</dl>
+</section>
+<section id="hero-stats" class="guide-section">
+<h2>Read hero stats in the right context</h2>
+<p>Choose the same season, mode and hero before comparing win rate or KDA. A high percentage across a few matches is a small sample; a whole-account total is not a hero-specific statistic. Where a provider does not label a field’s definition or sample, keep that uncertainty visible.</p>
+<p>RivalsMeta’s reviewed profile included a Heroes tab, but private career data limited what we could inspect. Availability can differ by profile.</p>
+<div class="inline-links">
+<a href="/heroes/doctor-strange/">Doctor Strange guide</a>
+<a href="/heroes/invisible-woman/">Invisible Woman guide</a>
+<a href="/heroes/magneto/">Magneto guide</a>
+</div>
+</section>
+<section id="faq" class="guide-section">
+<h2>Quick answers</h2>
+<details>
+<summary>Does this website look up my account?</summary>
+<p>No. The buttons open independent third-party services. This fan site provides instructions and does not receive your player UID or game credentials.</p>
+</details>
+<details>
+<summary>Do I need to install a tracker?</summary>
+<p>The browser pages checked below opened without an installation or sign-in. Optional desktop apps are separate products; review their publisher’s requirements.</p>
+</details>
+<details>
+<summary>Can I unlock another player’s private matches?</summary>
+<p>A privacy message is a limit on the data being shown. We have no verified way to bypass it. The player can review the current in-game privacy settings themselves.</p>
+</details>
+<details>
+<summary>Why do two sites show different stats?</summary>
+<p>First match the season, mode, hero filter, update time and number of matches. Different samples or collection windows can produce different figures. Unlabelled totals are not a reliable comparison.</p>
+</details>
+</section>
+<section id="next" class="guide-section">
+<h2>Finished checking your stats?</h2>
+<div class="task-cards">
+<a href="/guides/marvel-rivals-player-stats" data-analytics-event="tracker_guide_click">
+<span>01 /</span>
+<h3>Read your profile →</h3>
+<p>What summary fields mean and how to compare them.</p>
+</a>
+<a href="/guides/marvel-rivals-match-history" data-analytics-event="tracker_guide_click">
+<span>02 /</span>
+<h3>Review your matches →</h3>
+<p>Use history without overreading missing records.</p>
+</a>
+<a href="/play/last-slot/" data-analytics-event="tracker_guide_click">
+<span>03 /</span>
+<h3>Play Last Slot →</h3>
+<p>Pick the sixth hero. Rescue a teammate in three turns.</p>
+</a>
+</div>
+</section>
+</main>
+<footer class="pg-foot">
+<a class="pg-brand" href="/">MR / RIVALS</a>
+<p>Independent fan resource. Not affiliated with Marvel Games or NetEase Games.<br>Third-party services control their own data, privacy and availability.</p>
+<div>
+<a href="/privacy-policy">Privacy</a>
+<a href="/terms-of-service">Site terms</a>
+</div>
+</footer>
+</body>
 </html>

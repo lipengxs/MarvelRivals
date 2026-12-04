@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "learn-01",
+    "version": "1",
+    "kind": "tutorial",
+    "number": 1,
+    "title": "Bring them home",
+    "brief": "Touch your teammate on the way. Keep moving to the green exit.",
+    "hint": "Two straight moves can do the job. Pick up the ally at row 4, column 3.",
+    "start": [
+      6,
+      3
+    ],
+    "ally": [
+      4,
+      3
+    ],
+    "exit": [
+      2,
+      3
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 0
+      }
+    ],
+    "candidates": [
+      "jeff",
+      "invisible",
+      "hulk"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learn-02",
+    "version": "1",
+    "kind": "tutorial",
+    "number": 2,
+    "title": "A wall is also cover",
+    "brief": "Breaking a wall can open a route for you — and a shot for a turret.",
+    "hint": "Portal or vault over the wall. Smashing into row 4 exposes you.",
+    "start": [
+      6,
+      4
+    ],
+    "ally": [
+      3,
+      4
+    ],
+    "exit": [
+      2,
+      4
+    ],
+    "walls": [
+      [
+        4,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "strange",
+      "spider",
+      "hulk"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learn-03",
+    "version": "1",
+    "kind": "tutorial",
+    "number": 3,
+    "title": "Take the corner",
+    "brief": "Jeff can turn during a dive. Preview the path before committing.",
+    "hint": "Dive through (6,3), (5,3), then (4,3). Your teammate comes with you.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      5,
+      3
+    ],
+    "exit": [
+      3,
+      3
+    ],
+    "walls": [
+      [
+        5,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          7,
+          6
+        ],
+        "direction": 0
+      }
+    ],
+    "candidates": [
+      "jeff",
+      "rocket",
+      "magneto"
+    ],
+    "allyHero": "luna-snow",
+    "allyName": "Luna Snow",
+    "witnesses": [
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              6,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              6,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learn-04",
+    "version": "1",
+    "kind": "tutorial",
+    "number": 4,
+    "title": "One protected step",
+    "brief": "A shield lasts for one fire phase, not the whole puzzle.",
+    "hint": "Shield-step onto your teammate, then leave the firing row.",
+    "start": [
+      6,
+      4
+    ],
+    "ally": [
+      4,
+      4
+    ],
+    "exit": [
+      2,
+      4
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "invisible",
+      "groot",
+      "hulk"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learn-05",
+    "version": "1",
+    "kind": "tutorial",
+    "number": 5,
+    "title": "Remember the way back",
+    "brief": "The exit is where you started. Save one action for the return.",
+    "hint": "Rocket can move twice to the ally, then recall with them.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      2,
+      2
+    ],
+    "exit": [
+      6,
+      2
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          7,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "rocket",
+      "strange",
+      "groot"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "rocket",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              4,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              2
+            ],
+            "path": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              6,
+              2
+            ],
+            "path": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-001",
+    "version": "1",
+    "kind": "daily",
+    "number": 1,
+    "title": "The missing sixth",
+    "brief": "One wall, one open firing lane. Choose your entry carefully.",
+    "hint": "Changing the route is safer than opening the firing lane.",
+    "start": [
+      6,
+      4
+    ],
+    "ally": [
+      3,
+      4
+    ],
+    "exit": [
+      2,
+      4
+    ],
+    "walls": [
+      [
+        4,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "strange",
+      "spider",
+      "hulk"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-002",
+    "version": "1",
+    "kind": "daily",
+    "number": 2,
+    "title": "Cross the red line",
+    "brief": "Your teammate is in the firing lane. Find a safe exit from it.",
+    "hint": "Use protection while picking them up. Leave the row next.",
+    "start": [
+      6,
+      4
+    ],
+    "ally": [
+      4,
+      4
+    ],
+    "exit": [
+      2,
+      4
+    ],
+    "walls": [
+      [
+        2,
+        6
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "invisible",
+      "strange",
+      "jeff"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              4
+            ],
+            "path": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-003",
+    "version": "1",
+    "kind": "daily",
+    "number": 3,
+    "title": "Meet halfway",
+    "brief": "Sometimes the rescue should come to you.",
+    "hint": "An unobstructed straight pull saves the long return journey.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      3,
+      2
+    ],
+    "exit": [
+      6,
+      4
+    ],
+    "walls": [
+      [
+        4,
+        5
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          1,
+          7
+        ],
+        "direction": 2
+      }
+    ],
+    "candidates": [
+      "magneto",
+      "hulk",
+      "groot"
+    ],
+    "allyHero": "luna-snow",
+    "allyName": "Luna Snow",
+    "witnesses": [
+      {
+        "hero": "magneto",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              2
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              6,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              6,
+              4
+            ],
+            "path": [
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "magneto",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              2
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              6,
+              4
+            ],
+            "path": [
+              [
+                6,
+                3
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-004",
+    "version": "1",
+    "kind": "daily",
+    "number": 4,
+    "title": "Build before you cross",
+    "brief": "There is no cover on the rescue row. Make some.",
+    "hint": "A wall at (4,5) blocks the turret without blocking your escape.",
+    "start": [
+      5,
+      4
+    ],
+    "ally": [
+      4,
+      4
+    ],
+    "exit": [
+      4,
+      3
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "groot",
+      "hulk",
+      "invisible"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "groot",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              4,
+              5
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              4,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-005",
+    "version": "1",
+    "kind": "daily",
+    "number": 5,
+    "title": "Over, not through",
+    "brief": "A blocked column hides a short route to your teammate.",
+    "hint": "A vault can cross the wall without removing it.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      3,
+      2
+    ],
+    "exit": [
+      3,
+      4
+    ],
+    "walls": [
+      [
+        4,
+        2
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          6,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "spider",
+      "hulk",
+      "strange"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "spider",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              3,
+              2
+            ],
+            "path": [
+              [
+                4,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "spider",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-006",
+    "version": "1",
+    "kind": "daily",
+    "number": 6,
+    "title": "Make an entrance",
+    "brief": "This wall blocks the route, not a turret. Spend your actions well.",
+    "hint": "Smash-and-step combines two jobs. Ordinary smashing can also work.",
+    "start": [
+      6,
+      3
+    ],
+    "ally": [
+      4,
+      3
+    ],
+    "exit": [
+      3,
+      3
+    ],
+    "walls": [
+      [
+        5,
+        3
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          7,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "hulk",
+      "rocket",
+      "groot"
+    ],
+    "allyHero": "luna-snow",
+    "allyName": "Luna Snow",
+    "witnesses": [
+      {
+        "hero": "hulk",
+        "actions": [
+          {
+            "type": "smash",
+            "to": [
+              5,
+              3
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "hulk",
+        "actions": [
+          {
+            "type": "smash",
+            "to": [
+              5,
+              3
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-007",
+    "version": "1",
+    "kind": "daily",
+    "number": 7,
+    "title": "The crooked route",
+    "brief": "The direct way out is blocked. Carry your teammate around the corner.",
+    "hint": "Jeff can collect the ally and turn toward the right-hand passage in one dive.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      5,
+      3
+    ],
+    "exit": [
+      3,
+      3
+    ],
+    "walls": [
+      [
+        5,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          1,
+          6
+        ],
+        "direction": 2
+      }
+    ],
+    "candidates": [
+      "jeff",
+      "rocket",
+      "hulk"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "smash",
+            "to": [
+              4,
+              3
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                6,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              3,
+              3
+            ],
+            "path": [
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-008",
+    "version": "1",
+    "kind": "daily",
+    "number": 8,
+    "title": "A round trip",
+    "brief": "Reach the far end, then take your teammate back to the start.",
+    "hint": "Keep recall available for the last action.",
+    "start": [
+      2,
+      2
+    ],
+    "ally": [
+      6,
+      2
+    ],
+    "exit": [
+      2,
+      2
+    ],
+    "walls": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          7,
+          6
+        ],
+        "direction": 0
+      }
+    ],
+    "candidates": [
+      "rocket",
+      "jeff",
+      "strange"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "rocket",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              4,
+              2
+            ],
+            "path": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              6,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              2
+            ],
+            "path": [
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-009",
+    "version": "1",
+    "kind": "daily",
+    "number": 9,
+    "title": "Across the crossfire",
+    "brief": "The rescue is above a wall on an exposed row.",
+    "hint": "A portal changes position without opening the wall.",
+    "start": [
+      6,
+      6
+    ],
+    "ally": [
+      3,
+      6
+    ],
+    "exit": [
+      1,
+      6
+    ],
+    "walls": [
+      [
+        4,
+        6
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          4,
+          1
+        ],
+        "direction": 1
+      }
+    ],
+    "candidates": [
+      "strange",
+      "magneto",
+      "spider"
+    ],
+    "allyHero": "luna-snow",
+    "allyName": "Luna Snow",
+    "witnesses": [
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              6
+            ],
+            "path": [
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              3,
+              6
+            ],
+            "path": [
+              [
+                3,
+                6
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              1,
+              6
+            ],
+            "path": [
+              [
+                2,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "strange",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              6
+            ],
+            "path": [
+              [
+                3,
+                6
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              6
+            ],
+            "path": [
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              1,
+              6
+            ],
+            "path": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-010",
+    "version": "1",
+    "kind": "daily",
+    "number": 10,
+    "title": "A pickup on the way",
+    "brief": "Your destination is not the only space that matters.",
+    "hint": "Take a dive through the ally, then approach the exit from below.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      5,
+      3
+    ],
+    "exit": [
+      4,
+      5
+    ],
+    "walls": [
+      [
+        5,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          1,
+          7
+        ],
+        "direction": 2
+      }
+    ],
+    "candidates": [
+      "jeff",
+      "magneto",
+      "strange"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              6,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              5,
+              3
+            ],
+            "path": [
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              4,
+              5
+            ],
+            "path": [
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "jeff",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              6,
+              3
+            ],
+            "path": [
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              5,
+              5
+            ],
+            "path": [
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              4,
+              5
+            ],
+            "path": [
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-011",
+    "version": "1",
+    "kind": "daily",
+    "number": 11,
+    "title": "Save the shield",
+    "brief": "The exit itself is exposed. Do not use your protection too soon.",
+    "hint": "Pick up the ally on row 5, move across row 5, and shield-step into the exit.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      5,
+      2
+    ],
+    "exit": [
+      4,
+      4
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          4,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "invisible",
+      "jeff",
+      "strange"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              5,
+              4
+            ],
+            "path": [
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              4,
+              4
+            ],
+            "path": [
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-012",
+    "version": "1",
+    "kind": "daily",
+    "number": 12,
+    "title": "Open the rescue lane",
+    "brief": "A pull is only useful when its line is clear.",
+    "hint": "Move next to the wall, break it normally, then pull from the exit.",
+    "start": [
+      2,
+      2
+    ],
+    "ally": [
+      2,
+      6
+    ],
+    "exit": [
+      2,
+      3
+    ],
+    "walls": [
+      [
+        2,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          7,
+          7
+        ],
+        "direction": 0
+      }
+    ],
+    "candidates": [
+      "magneto",
+      "hulk",
+      "strange"
+    ],
+    "allyHero": "luna-snow",
+    "allyName": "Luna Snow",
+    "witnesses": [
+      {
+        "hero": "magneto",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              2,
+              3
+            ],
+            "path": [
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "type": "smash",
+            "to": [
+              2,
+              4
+            ],
+            "path": []
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              6
+            ],
+            "path": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-013",
+    "version": "1",
+    "kind": "daily",
+    "number": 13,
+    "title": "Do not stop in the lane",
+    "brief": "Turrets fire after an action, not halfway through a move.",
+    "hint": "Cross row 3 without ending there. Recall after reaching the ally.",
+    "start": [
+      6,
+      2
+    ],
+    "ally": [
+      2,
+      2
+    ],
+    "exit": [
+      6,
+      2
+    ],
+    "walls": [
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "turrets": [
+      {
+        "at": [
+          3,
+          7
+        ],
+        "direction": 3
+      }
+    ],
+    "candidates": [
+      "rocket",
+      "jeff",
+      "magneto"
+    ],
+    "allyHero": "mantis",
+    "allyName": "Mantis",
+    "witnesses": [
+      {
+        "hero": "rocket",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              4,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "move",
+            "to": [
+              2,
+              2
+            ],
+            "path": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              6,
+              2
+            ],
+            "path": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "hero": "magneto",
+        "actions": [
+          {
+            "type": "move",
+            "to": [
+              5,
+              2
+            ],
+            "path": [
+              [
+                5,
+                2
+              ]
+            ]
+          },
+          {
+            "type": "skill",
+            "to": [
+              2,
+              2
+            ],
+            "path": []
+          },
+          {
+            "type": "move",
+            "to": [
+              6,
+              2
+            ],
+            "path": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-014",
+    "version": "1",
+    "kind": "daily",
+    "number": 14,
+    "title": "One bubble, two beams",
+    "brief": "You start in danger. Rescue and escape before the first fire phase ends.",
+    "hint": "One shield-step can collect the ally and reach the exit, blocking both beams.",
+    "start": [
+      3,
+      2
+    ],
+    "ally": [
+      3,
+      3
+    ],
+    "exit": [
+      3,
+      4
+    ],
+    "walls": [],
+    "turrets": [
+      {
+        "at": [
+          3,
+          7
+        ],
+        "direction": 3
+      },
+      {
+        "at": [
+          1,
+          4
+        ],
+        "direction": 2
+      }
+    ],
+    "candidates": [
+      "invisible",
+      "groot",
+      "hulk"
+    ],
+    "allyHero": "adam-warlock",
+    "allyName": "Adam Warlock",
+    "witnesses": [
+      {
+        "hero": "invisible",
+        "actions": [
+          {
+            "type": "skill",
+            "to": [
+              3,
+              4
+            ],
+            "path": [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

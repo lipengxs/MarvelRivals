@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Last Slot: A Daily Marvel Rivals Puzzle | Three Turns to Rescue</title>
+  <meta name="description" content="Pick the sixth hero, reshape the battlefield and rescue your teammate in three turns. Play Last Slot, a free daily Marvel Rivals fan puzzle with eight heroes.">
+  <link rel="canonical" href="https://marvelrivals.net/play/last-slot/">
+  <meta property="og:type" content="website">
+<meta property="og:title" content="Last Slot — Can you save this team?">
+  <meta property="og:description" content="One missing hero. Three turns. A new rescue puzzle every day.">
+  <meta property="og:url" content="https://marvelrivals.net/play/last-slot/">
+<meta property="og:image" content="https://marvelrivals.net/static/last-slot/share-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#151318">
+  <link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/last-slot/game.css">
+  <script src="/static/site-analytics.js" defer>
+</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Last Slot — Daily Marvel Rivals Fan Puzzle","url":"https://marvelrivals.net/play/last-slot/","description":"A free, original three-turn rescue puzzle inspired by team selection and destructible terrain."},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://marvelrivals.net/"},{"@type":"ListItem","position":2,"name":"Last Slot","item":"https://marvelrivals.net/play/last-slot/"}]}]</script>
+</head>
+<body>
+  <a class="skip" href="#game">Skip to puzzle</a>
+  <header class="site-head">
+<a class="wordmark" href="/">MR<span> / </span>RIVALS<span class="fan">INDEPENDENT FAN GUIDE</span>
+</a>
+<nav aria-label="Main">
+<a href="/guides/rivals-tracker">Tracker guide</a>
+<a href="/heroes/">Heroes</a>
+<a href="#how-to-play">How to play ↗</a>
+</nav>
+</header>
+  <main>
+    <section class="intro">
+<div>
+<p class="eyebrow">
+<span class="live-dot">
+</span> THE DAILY RESCUE CHALLENGE</p>
+<h1>LAST <span>SLOT</span>
+<i aria-hidden="true">06</i>
+</h1>
+<p class="deck">Five teammates locked in. One spot left.<br>Pick your hero. <strong>Make three turns count.</strong>
+</p>
+</div>
+<div class="issue">
+<span>SMALL BOARD.<br>BIG SAVE.</span>
+<p>No timer. No login.<br>Just your next good move.</p>
+</div>
+</section>
+    <section id="game" class="game-shell" aria-label="Last Slot puzzle">
+      <div class="mission-bar">
+<div>
+<span id="issue-label" class="label">MISSION CONTROL</span>
+<h2 id="mission-title">Your next rescue is loading…</h2>
+</div>
+<div class="reset-clock">
+<span id="clock-label">Next daily · 00:00 UTC</span>
+<strong id="countdown">—</strong>
+<small id="local-reset">
+</small>
+</div>
+</div>
+      <p id="notice" class="notice" role="status" hidden>
+</p>
+      <div class="challenge-picker">
+<button id="today-button" type="button">Today's challenge</button>
+<label for="challenge-select">Learn &amp; replay</label>
+<select id="challenge-select">
+<option value="">Choose a challenge</option>
+</select>
+<span id="mode-label" class="mode-tag">FIRST TRY</span>
+</div>
+      <div id="play-area" class="play-layout" hidden>
+        <div class="board-column">
+          <div class="board-caption">
+<p id="mission-brief">
+</p>
+<span id="turn-counter">0 / 3 TURNS</span>
+</div>
+          <div class="board-frame">
+<div class="axis-top" aria-hidden="true">
+<span>1</span>
+<span>2</span>
+<span>3</span>
+<span>4</span>
+<span>5</span>
+<span>6</span>
+<span>7</span>
+</div>
+<div id="board" role="grid" aria-label="Seven by seven rescue board. Arrow keys move focus; Enter previews; C confirms." aria-rowcount="7" aria-colcount="7">
+</div>
+</div>
+          <div class="legend">
+<span>
+<i class="legend-player">
+</i>You</span>
+<span>
+<i class="legend-ally">
+</i>Rescue</span>
+<span>
+<i class="legend-exit">
+</i>Exit</span>
+<span>
+<i class="legend-wall">
+</i>Wall</span>
+<span>
+<i class="legend-danger">
+</i>Fire lane</span>
+</div>
+          <div id="action-controls" class="action-controls" role="group" aria-label="Choose action">
+<button data-mode="move" type="button" aria-pressed="true">
+<b>1</b> Move <small>1–2 straight</small>
+</button>
+<button data-mode="smash" type="button" aria-pressed="false">
+<b>2</b> Break wall <small>Adjacent, no step</small>
+</button>
+<button data-mode="skill" type="button" aria-pressed="false">
+<b>3</b> <span id="skill-name">Ability</span>
+<small id="skill-state">Once per puzzle</small>
+</button>
+</div>
+          <div id="preview-panel" class="preview-panel">
+<p id="preview-text" aria-live="polite">Choose a hero, then select a highlighted square to preview your action.</p>
+<label id="route-label" for="route-select" hidden>Choose your route<select id="route-select">
+</select>
+</label>
+<button id="confirm-action" type="button" disabled>Confirm move <span>↵</span>
+</button>
+</div>
+          <p class="keyboard-help">Arrow keys: focus a square · Enter: preview · C: confirm · 1 / 2 / 3: action</p>
+        </div>
+        <aside class="mission-sidebar" aria-label="Hero selection and mission status">
+          <div class="sidebar-heading">
+<p class="label">THE SIXTH PICK</p>
+<span>YOU DECIDE</span>
+</div>
+<div id="hero-choices" class="hero-choices">
+</div>
+          <div class="team-card">
+<p class="label">ALREADY LOCKED IN</p>
+<div id="locked-team" class="locked-team">
+</div>
+<p id="rescue-status" class="rescue-status">
+</p>
+</div>
+          <div class="field-notes">
+<p class="label">FIELD NOTES</p>
+<p>Turrets fire <strong>after</strong> your action. A wall can be a shortcut and your only cover.</p>
+<details id="hint-details">
+<summary>Need a hint?</summary>
+<p id="hint-text">
+</p>
+</details>
+</div>
+          <div class="run-tools">
+<button id="restart-button" type="button">Restart / change hero</button>
+<button id="undo-button" type="button" disabled>Undo practice move</button>
+</div>
+<p id="attempt-note" class="attempt-note">
+</p>
+        </aside>
+      </div>
+      <section id="result" class="result" aria-live="polite" hidden>
+<p id="result-kicker" class="label">
+</p>
+<h2 id="result-title">
+</h2>
+<p id="result-description">
+</p>
+<p id="first-result">
+</p>
+<div class="result-buttons">
+<button id="share-button" type="button">Share this challenge ↗</button>
+<button id="practice-button" type="button">Try another solution</button>
+<button id="next-lesson" type="button" hidden>Next lesson →</button>
+</div>
+<p id="share-status" role="status">
+</p>
+<label id="share-fallback" hidden>Copy your challenge<textarea id="share-text" readonly rows="6">
+</textarea>
+</label>
+<div id="related-guides" class="related-guides">
+</div>
+</section>
+    </section>
+    <section id="how-to-play" class="how-to">
+<p class="eyebrow">THE BRIEFING</p>
+<h2>A good pick changes everything.</h2>
+<div class="how-grid">
+<article>
+<span>01 / PICK</span>
+<h3>Fill the final slot.</h3>
+<p>Three candidates. One ability each. Read what they can do before spending a turn.</p>
+</article>
+<article>
+<span>02 / PLAN</span>
+<h3>Find the safe route.</h3>
+<p>Move 1–2 straight spaces, break an adjacent wall, or use your one-off ability. Preview first.</p>
+</article>
+<article>
+<span>03 / RESCUE</span>
+<h3>Bring both of you home.</h3>
+<p>Touch your teammate to pick them up. Survive turret fire at the exit in three turns or fewer.</p>
+</article>
+</div>
+<p class="rules-note">Turrets fire after movement and pickup, before the win check. Crossing a firing lane is safe if you do not stop in it. Walls stop shots; removing one changes the danger immediately. First attempts are saved; practice allows undo. New daily challenges reset at 00:00 UTC.</p>
+<details>
+<summary>Meet the eight rescue specialists</summary>
+<div id="hero-handbook" class="handbook">
+</div>
+</details>
+<p class="fan-note">An original, unofficial fan puzzle. These simplified board abilities are our own puzzle rules, not live game balance or official Team-Up mechanics. Progress stays in this browser. See our <a href="/privacy-policy">privacy policy</a>.</p>
+<noscript>
+<p class="notice">JavaScript is needed to play. The rules above and our <a href="/guides/rivals-tracker">Tracker guide</a> remain available.</p>
+</noscript>
+</section>
+  </main>
+  <footer class="site-foot">
+<a class="wordmark" href="/">MR / RIVALS</a>
+<p>Made for the next good move.<br>Independent fan resource. Marvel names belong to their owners.</p>
+<a href="/guides/rivals-tracker">Stats &amp; Tracker help ↗</a>
+<a href="/privacy-policy">Privacy</a>
+</footer>
+  <script type="module" src="/static/last-slot/app.mjs">
+</script>
+</body>
+</html>

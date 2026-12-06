@@ -19,7 +19,8 @@ export function patchPublicPage(publicHTML,localHTML,file,stage) {
   }else{
     let block=localHTML.match(/<section class="growth-links"[\s\S]*?<\/section>/)[0];
     if(stage==='tracker')block=stripGameLinks(block);
-    html=html.replace(file==='index.html'?/<main>/:/<\/main>/,match=>file==='index.html'?match+block:block+match);
+    if(html.includes('class="growth-links"'))html=html.replace(/<section class="growth-links"[\s\S]*?<\/section>/,block);
+    else html=html.replace(file==='index.html'?/<main>/:/<\/main>/,match=>file==='index.html'?match+block:block+match);
   }
   if(!file.startsWith('heroes/')) {
     html=html.replace(/<p>©[^<]*All rights reserved\.<\/p>/,'<p>Independent fan guide. Marvel Rivals and related marks belong to their respective owners. Not affiliated with Marvel Games or NetEase Games.</p>');
@@ -34,11 +35,11 @@ export function patchPublicPage(publicHTML,localHTML,file,stage) {
   }
   return analytics(html);
 }
-export function mergeSitemap(source,paths) {
+export function mergeSitemap(source,paths,lastmod='2026-12-03') {
   let html=source;
   for(const route of paths){
     const url='https://marvelrivals.net'+route;
-    if(!html.includes(`<loc>${url}</loc>`))html=html.replace('</urlset>',`<url><loc>${url}</loc><lastmod>2026-12-03</lastmod></url>\n</urlset>`);
+    if(!html.includes(`<loc>${url}</loc>`))html=html.replace('</urlset>',`<url><loc>${url}</loc><lastmod>${lastmod}</lastmod></url>\n</urlset>`);
   }
   return html.replace(/(<loc>https:\/\/marvelrivals.net\/guides\/rivals-tracker<\/loc>\s*<lastmod>)[^<]*/,(_,prefix)=>prefix+'2026-12-03');
 }

@@ -34,6 +34,7 @@ test('release overlay preserves unrelated live content, excludes unpublished loc
  const publicHTML='<html><head><title>Public</title></head><body><main><h1>Public hero</h1><p>PUBLIC ONLY MARKER</p></main></body></html>';
  const local=await read('heroes/doctor-strange/index.html');const tracker=patchPublicPage(publicHTML,local,'heroes/doctor-strange/index.html','tracker');const game=patchPublicPage(publicHTML,local,'heroes/doctor-strange/index.html','game');
  assert(tracker.includes('PUBLIC ONLY MARKER'));assert(tracker.includes('How to read hero statistics'));assert(!tracker.includes('/play/last-slot/'));assert(game.includes('/play/last-slot/'));assert(!game.includes('season-decision.js'));assert(!game.includes('/season/'));
+ assert.equal((patchPublicPage(game,local,'heroes/doctor-strange/index.html','game').match(/class="growth-links"/g)||[]).length,1);
  assert(!stripGameLinks(await read('guides/rivals-tracker.html')).includes('href="/play/last-slot/"'));
  const merged=mergeSitemap('<urlset><url><loc>https://marvelrivals.net/</loc></url></urlset>',routes);assert(merged.includes('https://marvelrivals.net/</loc>'));assert(!merged.includes('/season/'));assert.equal(mergeSitemap(merged,routes),merged);
 });

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
+import {planningPages,planningAssets,planningRoute} from './planning-pages.mjs';
 const base=process.argv[2];if(!base)throw new Error('Usage: node scripts/check-release.mjs artifacts/release-directory');
 const hash=buffer=>crypto.createHash('sha256').update(buffer).digest('hex');
 const urls=html=>[...html.matchAll(/<loc>([^<]*)<\/loc>/g)].map(m=>m[1]);
@@ -26,7 +27,9 @@ for(const stage of ['tracker','game']) {
  }
  const sitemap=urls(await fs.readFile(path.join(folder,'sitemap.xml'),'utf8'));
  assert.equal(new Set(sitemap).size,sitemap.length);assert(original.every(url=>sitemap.includes(url)));
- assert.equal(sitemap.length,original.length+(stage==='tracker'?2:3));
+ const expectedNew=[...['/guides/marvel-rivals-player-stats','/guides/marvel-rivals-match-history'],...(stage==='game'?['/play/last-slot/']:[]),...(manifest.includePlanning?planningPages.map(planningRoute):[])].filter(route=>!original.includes('https://marvelrivals.net'+route));
+ assert.equal(sitemap.length,original.length+expectedNew.length);
+ if(manifest.includePlanning)for(const file of [...planningPages,...planningAssets])assert(listed.includes(file),`Missing planning release file: ${file}`);
  assert.equal(listed.some(f=>f.startsWith('play/')),stage==='game');
  console.log(`PASS ${stage}: ${listed.length} scoped files, ${sitemap.length} sitemap URLs, manifests and dependencies consistent.`);
 }

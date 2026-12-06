@@ -117,6 +117,11 @@ for file in files:
 baseline = Path(report['baseline']) / 'site'
 before_names = {file.relative_to(baseline).as_posix() for file in baseline.rglob('*') if file.is_file()}
 assert before_names <= names, 'An original file is missing.'
+for name in report.get('adsterraPages', []):
+    text = (site / name).read_text()
+    assert text.count('data-ad-provider="adsterra"') == 1, name
+    assert text.count('src="/static/tracker-ad.html"') == 1, name
+    assert 'href="/static/site-ad.css?v=1"' in text, name
 for name in ['static/last-slot/schedule.json', 'static/last-slot/puzzles-v1.json',
              'static/last-slot/rules-v1.mjs', '_redirects']:
     assert (site / name).read_bytes() == (baseline / name).read_bytes(), name
@@ -132,12 +137,14 @@ result = dict(archive=str(archive), MiB=round(archive.stat().st_size / 1024**2, 
               bytes=archive.stat().st_size, sha256=sha(archive.read_bytes()),
               files=len(files), preserved_baseline_files=len(before_names),
               unified_pages=pages, sitemap_routes=len(routes),
-              last_slot_calendar=[min(schedule['dates']), max(schedule['dates'])])
+              last_slot_calendar=[min(schedule['dates']), max(schedule['dates'])],
+              added_adsterra_pages=len(report.get('adsterraPages', [])))
 (root / 'archive-report.json').write_text(json.dumps(result, indent=2) + '\n')
 (root / 'README.txt').write_text(
     'Upload the ZIP, or the contents of site/, to your existing static hosting.\n'
     'The ZIP has index.html at its root. Do not upload this entire output folder.\n'
     'All baseline files, hero pages, planning pages and Last Slot calendar are retained.\n'
     'This package adds a unified shell, a game hub and three new games.\n'
+    'Added tutorial, planning and game pages include the existing Adsterra banner.\n'
     'No production deployment was performed. Keep the previous ZIP for rollback.\n')
 print(json.dumps(result, indent=2))

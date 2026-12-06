@@ -1,5 +1,42 @@
 # Unified navigation and fan arcade
 
+## Adsterra coverage update — December 6, 2026
+
+At the user's request the added pages now include the existing Adsterra banner:
+ten planning/source pages, both Tracker tutorials and five game/hub pages, 17
+pages in total. The Tracker main guide and previously configured ads remain
+unchanged. `scripts/adsterra-pages.mjs` inserts one labelled iframe immediately
+after each intro; `static/site-ad.css` reserves 104px outside forms and games.
+The shared shell and arcade generator apply this policy during regeneration.
+
+All units reuse `/static/tracker-ad.html`, the existing 468×60 publisher key and
+the `highperformanceformat.com` script. The original payload is byte-identical;
+preview hosts do not request paid ads. Real production fill was not tested.
+
+The ads-inclusive package contains 750 files, retains all 749 paths from the
+complete arcade package and preserves its published calendar and 78 sitemap
+routes. All 49 automated tests pass. Browser checks covered all 17 pages at
+360/390/768/1280px, with exactly one 104px ad slot per page, no document overflow
+and no placement inside game/form controls. Hero Signal remains playable and
+Last Slot's rules fragment stays below the sticky header. The in-app browser
+reported anonymous MutationObserver errors with an Electron sandbox stack;
+no site script contains such an observer. Details are recorded in ignored
+`artifacts/adsterra-review-2026-12-06/`, alongside layout checks and screenshots.
+
+Build from the verified complete arcade package, using a new output directory:
+
+```sh
+node scripts/build-unified-release.mjs artifacts/MarvelRivals-unified-arcade-final-2026-12-06 artifacts/NEW-AD-RELEASE
+python3 scripts/archive-site.py artifacts/NEW-AD-RELEASE NEW-AD-RELEASE.zip
+```
+
+The builder/archiver also check the 17-page ad coverage. Use the new
+`MarvelRivals-with-Adsterra-2026-12-06.zip` for this update. It is copied to
+Downloads and has `index.html` at its root. The earlier ZIP remains available
+for rollback. Upload to the existing host manually.
+
+## Original unified-shell release
+
 Reviewed and implemented December 6, 2026. The deployed site had separate legacy,
 Tracker, planning and Last Slot shells. That caused different logos, menus,
 backgrounds and mobile navigation. A Last Slot rules fragment also scrolled

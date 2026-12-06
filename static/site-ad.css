@@ -1,0 +1,3 @@
+.site-unified .site-ad{box-sizing:border-box;position:static;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;min-width:0;height:104px;padding:8px 0 4px;margin:24px 0;background:#fff;border:1px solid #d9d9df;overflow:hidden;contain:layout paint}
+.site-unified .site-ad>span{display:block;flex:none;height:16px;font:8px/16px Arial,Helvetica,sans-serif;letter-spacing:1px;color:#666}
+.site-unified .site-ad>iframe{display:block;position:static;flex:none;border:0;width:min(100%,468px);max-width:100%;height:70px;margin:0;padding:0}

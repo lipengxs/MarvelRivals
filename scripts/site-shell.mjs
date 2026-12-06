@@ -1,4 +1,5 @@
 import {GAMES} from '../static/arcade/rules-v1.mjs';
+import {addAdsterra} from './adsterra-pages.mjs';
 const website=[['/heroes/','Heroes'],['/guides/heroes-guides','Guides'],['/team-composer','Teams'],['/guides/rivals-tracker','Tracker'],['/play/','Games'],['/download','Download']];
 const arcade=[['/play/','All Games'],...GAMES.map(game=>[game.path,game.name])];
 const current=(route,path)=>path==='/play/'?route==='/play/':path==='/guides/heroes-guides'?route.startsWith('/guides/')&&!route.includes('tracker')&&!route.includes('player-stats')&&!route.includes('match-history'):path==='/guides/rivals-tracker'?/tracker|player-stats|match-history/.test(route):path==='/heroes/'?route.startsWith('/heroes/'):path==='/team-composer'?route==='/hero-team'||route==='/team-composer'||route.startsWith('/season/'):route===path;
@@ -24,5 +25,5 @@ export function unifyPage(html,route) {
   else html=html.replace(/(<body\b[^>]*>)/,'$1'+header(route));
   if(/<footer\b/.test(html))html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,footer(route));
   else html=html.replace('</body>',footer(route)+'</body>');
-  return html;
+  return addAdsterra(html,route);
 }

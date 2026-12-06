@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {unifyPage} from './site-shell.mjs';
 import {GAMES} from '../static/arcade/rules-v1.mjs';
 import {mergeSitemap} from './release-pages.mjs';
+import {adsterraPages} from './adsterra-pages.mjs';
 const [baselineArg,outputArg]=process.argv.slice(2);
 if(!baselineArg||!outputArg)throw new Error('Usage: node scripts/build-unified-release.mjs BASELINE_ROOT OUTPUT');
 const baseline=path.resolve(baselineArg),output=path.resolve(outputArg),site=path.join(output,'site');
@@ -25,7 +26,7 @@ await Promise.all(Array.from({length:6},async()=>{while(index<urls.length){const
 for(const file of ['heroes.html','404.html']){
  const response=await fetch('https://marvelrivals.net/'+file,{signal:AbortSignal.timeout(20000)});if(response.ok)await save(file,await response.text());
 }
-for(const file of ['play/index.html',...GAMES.slice(1).map(g=>'play/'+g.id+'/index.html'),'static/site-shell.css',...(await fs.readdir('static/arcade')).map(file=>'static/arcade/'+file),'static/last-slot/app.mjs'])await save(file,await fs.readFile(file));
+for(const file of ['play/index.html',...GAMES.slice(1).map(g=>'play/'+g.id+'/index.html'),'static/site-shell.css','static/site-ad.css','static/tracker-ad.html',...(await fs.readdir('static/arcade')).map(file=>'static/arcade/'+file),'static/last-slot/app.mjs'])await save(file,await fs.readFile(file));
 const htmlFiles=(await fs.readdir(site,{recursive:true})).filter(file=>file.endsWith('.html')&&!file.startsWith('static/')&&!file.startsWith('cdn-cgi/')&&!file.startsWith('yandex_'));
 for(const file of htmlFiles){
  const route=file==='index.html'?'/':file.endsWith('/index.html')?'/'+file.slice(0,-10):'/'+file.replace(/\.html$/,'');
@@ -33,10 +34,16 @@ for(const file of htmlFiles){
  for(const change of report.lossless_images)html=html.replaceAll(change.from,change.to);
  await save(file,html);
 }
+for(const file of adsterraPages){
+ const html=await fs.readFile(path.join(site,file),'utf8');
+ assert.equal((html.match(/data-ad-provider="adsterra"/g)||[]).length,1,`Adsterra coverage: ${file}`);
+ assert.equal((html.match(/src="\/static\/tracker-ad.html"/g)||[]).length,1,`Adsterra iframe: ${file}`);
+ assert(html.includes('href="/static/site-ad.css?v=1"'),`Adsterra styles: ${file}`);
+}
 let xml=mergeSitemap(liveXML,['/play/',...GAMES.slice(1).map(g=>g.path)],'2026-12-06');
 xml=xml.replace(/<lastmod>[^<]*<\/lastmod>/g,'<lastmod>2026-12-06</lastmod>');await save('sitemap.xml',xml);
 const files=[];for(const file of (await fs.readdir(site,{recursive:true})).sort())if((await fs.stat(path.join(site,file))).isFile()){const data=await fs.readFile(path.join(site,file));files.push({file,bytes:data.length,sha256:hash(data)});}
 assert(report.files.every(before=>files.some(after=>after.file===before.file)),'A baseline file was lost.');
-const result={builtAt:new Date().toISOString(),baseline:baseline,site,publicHTMLPages:htmlFiles.length,sitemapRoutes:[...xml.matchAll(/<loc>/g)].length,lossless_images:report.lossless_images,files};
+const result={builtAt:new Date().toISOString(),baseline:baseline,site,publicHTMLPages:htmlFiles.length,sitemapRoutes:[...xml.matchAll(/<loc>/g)].length,adsterraPages,lossless_images:report.lossless_images,files};
 await fs.writeFile(path.join(output,'upload-report.json'),JSON.stringify(result,null,2)+'\n');await fs.writeFile(path.join(output,'production-baseline.json'),JSON.stringify(observed,null,2)+'\n');
 console.log(`Built ${files.length} files, ${htmlFiles.length} unified HTML pages, ${result.sitemapRoutes} sitemap routes. Live Last Slot calendar preserved.`);

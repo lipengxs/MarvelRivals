@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import {previewServer} from '../scripts/preview.mjs';
 import {patchPublicPage,mergeSitemap,stripGameLinks} from '../scripts/release-pages.mjs';
 const read=file=>fs.readFile(new URL('../'+file,import.meta.url),'utf8');
-const routes=['/guides/rivals-tracker','/guides/marvel-rivals-player-stats','/guides/marvel-rivals-match-history','/play/last-slot/'];
+const routes=['/guides/rivals-tracker','/guides/marvel-rivals-player-stats','/guides/marvel-rivals-match-history','/play/last-slot/','/play/','/play/hero-signal/','/play/rescue-relay/','/play/last-pick/'];
 test('all public entry routes and local dependencies return 200, correct MIME, one canonical/H1',async()=>{
  const server=previewServer();await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const origin=`http://127.0.0.1:${server.address().port}`;
  try{for(const route of routes){const res=await fetch(origin+route);assert.equal(res.status,200);assert(res.headers.get('content-type').includes('text/html'));const html=await res.text();assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.equal((html.match(/rel="canonical"/g)||[]).length,1);assert(html.includes(`href="https://marvelrivals.net${route}"`));assert.equal((html.match(/src="\/static\/site-analytics.js"/g)||[]).length,1);

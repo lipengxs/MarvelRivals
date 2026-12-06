@@ -198,6 +198,8 @@ try {
   });
   window.addEventListener('hashchange',()=>{if(!['#game','#how-to-play'].includes(location.hash))loadChallenge();});
   loadChallenge();clock();setInterval(clock,1000);
+  // Board loading changes the rules section's position after native hash scroll.
+  if(location.hash==='#how-to-play')requestAnimationFrame(()=>$('how-to-play').scrollIntoView({block:'start',behavior:'instant'}));
 } catch(error) {
   $('mission-title').textContent='Mission control is offline';
   notice('The puzzle could not load. Reload to try again. The rules and Tracker guide below are still available.');

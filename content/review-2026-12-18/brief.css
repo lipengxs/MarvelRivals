@@ -1,0 +1,28 @@
+.site-unified .mr-brief{box-sizing:border-box;width:min(100%,960px);margin:clamp(16px,4vw,48px) auto;padding:clamp(18px,4vw,48px);background:#fff;color:#202127;border-top:5px solid #e62429;line-height:1.65;font-size:17px;text-align:left;overflow-wrap:anywhere}
+.site-unified .mr-brief h1,.site-unified .mr-brief h2{color:#16171c;line-height:1.14;text-align:left;letter-spacing:-.025em;font-weight:800;margin:1.25em 0 .5em}
+.site-unified .mr-brief h1{font-size:clamp(32px,4.4vw,54px);margin-top:.35em}
+.site-unified .mr-brief h2{font-size:clamp(22px,3vw,30px)}
+.site-unified .mr-brief p{margin:.75em 0;color:#303139;font-size:inherit}
+.site-unified .mr-brief .mr-date{color:#a3151c;font-size:13px;letter-spacing:.08em;font-weight:800;margin:0}
+.site-unified .mr-brief a{color:#a1121b;text-decoration:underline;text-underline-offset:3px;font-weight:bold}
+.mr-dates{margin:1.5em 0;border-bottom:1px solid #d6d8de}
+.mr-dates>div{display:grid;grid-template-columns:1fr 2.6fr;gap:1.5em;padding:1.25em 0;border-top:1px solid #d6d8de}
+.mr-dates dt{font-weight:800;color:#171820}.mr-dates dd{margin:0}
+.site-unified .guides-section:has(.mr-brief){padding-top:0}
+@media(max-width:620px){.mr-dates>div{grid-template-columns:1fr;gap:.5em}.site-unified .mr-brief{font-size:16px}.site-unified .guide-content:has(.mr-brief){padding:8px}}
+.site-unified .guides-section .server-table{min-width:0;table-layout:fixed;overflow-wrap:anywhere}
+.site-unified .guides-section .server-table :is(th,td){padding:10px;white-space:normal}
+.site-unified .growth-links+.hero{height:auto;min-height:0;padding:clamp(36px,6vw,88px) 0}
+.site-unified .growth-links+.hero .container{min-width:0;width:100%;box-sizing:border-box}
+.site-unified .growth-links+.hero h1{font-size:clamp(30px,5vw,56px);line-height:1.12}
+.site-unified .growth-links+.hero .countdown-container{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.site-unified .growth-links+.hero .countdown-item{min-width:0;width:auto}
+.site-unified .growth-links+.hero .countdown-item .label{white-space:normal}
+.site-unified .heroes-section:has(.roster-stats){padding-top:32px}
+@media(max-width:620px){
+  .site-unified .growth-links+.hero .countdown-container,.site-unified .heroes-section .roster-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .site-unified .growth-links+.hero .hero-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .site-unified .growth-links+.hero .platform-btn{min-width:0;width:100%;padding:12px 6px;font-size:14px}
+  .site-unified .growth-links+.hero .platform-btn svg{width:18px;flex-shrink:0}
+  .site-unified .growth-links+.hero .release-date{white-space:normal}
+}

@@ -1,0 +1,5704 @@
+{
+  "asOf": "2026-12-18",
+  "notes": [
+    "GSC Web，日期、查询、页面各自聚合。search 和 periods 顺序为本28/前28/本7/前7，null 为无返回行。",
+    "google/search/Tracker 依次为点击、曝光、CTR 百分点、平均排名。Bing 依次为点击、曝光，周桶以返回的日期在区间内汇总。",
+    "GA4 hostName 精确限定 marvelrivals.net，依次为会话、活跃用户、互动会话、浏览量、互动秒数、关键事件。events、toolByLanding 为事件数、总用户、会话。",
+    "daily 依次为日期、GSC 点击/曝光/CTR 百分点/排名、Bing 点击/曝光。inlinks 统计 sitemap 其他 HTML 页静态链接来源数。"
+  ],
+  "periods": [
+    {
+      "start": "2026-11-19",
+      "end": "2026-12-16",
+      "google": [
+        516,
+        46231,
+        1.12,
+        10.6
+      ],
+      "bing": [
+        40,
+        5698
+      ],
+      "bingWeeklyPages": [
+        [
+          "/",
+          [
+            20,
+            2352
+          ]
+        ],
+        [
+          "/terms-of-service",
+          [
+            10,
+            147
+          ]
+        ],
+        [
+          "/heroes",
+          [
+            4,
+            149
+          ]
+        ],
+        [
+          "/news",
+          [
+            2,
+            298
+          ]
+        ],
+        [
+          "/heroes/daredevil/",
+          [
+            2,
+            172
+          ]
+        ],
+        [
+          "/privacy-policy",
+          [
+            2,
+            58
+          ]
+        ],
+        [
+          "/heroes/loki/",
+          [
+            2,
+            20
+          ]
+        ],
+        [
+          "/guides/rivals-tracker",
+          [
+            1,
+            207
+          ]
+        ],
+        [
+          "/heroes/white-fox/",
+          [
+            1,
+            136
+          ]
+        ],
+        [
+          "/heroes/rogue/",
+          [
+            1,
+            132
+          ]
+        ],
+        [
+          "/download",
+          [
+            1,
+            41
+          ]
+        ],
+        [
+          "/heroes/gambit/",
+          [
+            1,
+            9
+          ]
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "/heroes/scarlet-witch/",
+          [
+            0,
+            144
+          ]
+        ],
+        [
+          "/heroes/deadpool/",
+          [
+            0,
+            119
+          ]
+        ],
+        [
+          "/heroes/black-cat/",
+          [
+            0,
+            70
+          ]
+        ],
+        [
+          "/heroes/spider-man/",
+          [
+            0,
+            48
+          ]
+        ],
+        [
+          "/heroes/phoenix/",
+          [
+            0,
+            32
+          ]
+        ],
+        [
+          "/heroes/angela/",
+          [
+            0,
+            30
+          ]
+        ],
+        [
+          "/guides/video-guides",
+          [
+            0,
+            25
+          ]
+        ]
+      ],
+      "ga4": [
+        [
+          1081,
+          1013,
+          374,
+          1317,
+          11505,
+          0
+        ]
+      ],
+      "channels": [
+        [
+          "Organic Search",
+          654,
+          607,
+          293,
+          857,
+          8901,
+          0
+        ],
+        [
+          "Direct",
+          375,
+          357,
+          63,
+          404,
+          1691,
+          0
+        ],
+        [
+          "AI Assistant",
+          19,
+          19,
+          8,
+          28,
+          160,
+          0
+        ],
+        [
+          "Unassigned",
+          19,
+          17,
+          0,
+          13,
+          146,
+          0
+        ],
+        [
+          "Referral",
+          16,
+          13,
+          10,
+          15,
+          607,
+          0
+        ]
+      ],
+      "landing": [
+        [
+          "/",
+          588,
+          579,
+          213,
+          705,
+          4099,
+          0
+        ],
+        [
+          "/guides/rivals-tracker",
+          174,
+          162,
+          59,
+          222,
+          736,
+          0
+        ],
+        [
+          "/heroes",
+          135,
+          123,
+          69,
+          202,
+          6000,
+          0
+        ],
+        [
+          "/terms-of-service",
+          35,
+          22,
+          14,
+          53,
+          156,
+          0
+        ],
+        [
+          "(not set)",
+          25,
+          18,
+          1,
+          0,
+          129,
+          0
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          25,
+          22,
+          9,
+          29,
+          102,
+          0
+        ],
+        [
+          "/guides/heroes-guides",
+          11,
+          11,
+          0,
+          11,
+          2,
+          0
+        ],
+        [
+          "/hero-team",
+          11,
+          11,
+          1,
+          11,
+          68,
+          0
+        ],
+        [
+          "/heroes/spider-man",
+          6,
+          6,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          "/heroes/doctor-strange",
+          5,
+          5,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          "/heroes/jeff-the-land-shark",
+          5,
+          5,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          "/privacy-policy",
+          5,
+          5,
+          5,
+          8,
+          108,
+          0
+        ],
+        [
+          "/team-composer",
+          5,
+          5,
+          1,
+          9,
+          34,
+          0
+        ],
+        [
+          "/guides/team-composition",
+          4,
+          4,
+          1,
+          4,
+          19,
+          0
+        ],
+        [
+          "/heroes/hulk",
+          4,
+          4,
+          0,
+          4,
+          1,
+          0
+        ],
+        [
+          "/play/last-pick",
+          4,
+          4,
+          1,
+          4,
+          50,
+          0
+        ]
+      ],
+      "events": [
+        [
+          "page_view",
+          1317,
+          1008,
+          1056
+        ],
+        [
+          "session_start",
+          1066,
+          1002,
+          1065
+        ],
+        [
+          "first_visit",
+          993,
+          992,
+          993
+        ],
+        [
+          "user_engagement",
+          762,
+          559,
+          574
+        ],
+        [
+          "scroll",
+          455,
+          381,
+          386
+        ],
+        [
+          "click",
+          94,
+          79,
+          80
+        ],
+        [
+          "tracker_tool_open",
+          68,
+          54,
+          56
+        ],
+        [
+          "tracker_guide_click",
+          18,
+          16,
+          17
+        ],
+        [
+          "arcade_view",
+          4,
+          4,
+          4
+        ],
+        [
+          "challenge_view",
+          4,
+          2,
+          3
+        ],
+        [
+          "arcade_entry",
+          2,
+          2,
+          2
+        ],
+        [
+          "arcade_start",
+          1,
+          1,
+          1
+        ],
+        [
+          "planning_guide_click",
+          1,
+          1,
+          1
+        ]
+      ],
+      "toolByLanding": [
+        [
+          "/guides/rivals-tracker",
+          "tracker_tool_open",
+          59,
+          46,
+          47
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          "tracker_tool_open",
+          8,
+          7,
+          8
+        ],
+        [
+          "/team-composer",
+          "tracker_tool_open",
+          1,
+          1,
+          1
+        ]
+      ],
+      "trackerTop": [
+        [
+          "rivals data",
+          12,
+          7209,
+          0.17,
+          8.87
+        ],
+        [
+          "marvel rivals tracker",
+          95,
+          3389,
+          2.8,
+          9.92
+        ],
+        [
+          "marvel rivals data",
+          3,
+          3116,
+          0.1,
+          9.11
+        ],
+        [
+          "rivals tracker",
+          31,
+          1290,
+          2.4,
+          10.98
+        ],
+        [
+          "marvelrivals tracker",
+          9,
+          1206,
+          0.75,
+          8.4
+        ],
+        [
+          "marvel tracker",
+          10,
+          800,
+          1.25,
+          8.75
+        ],
+        [
+          "marvel rivals stats",
+          10,
+          778,
+          1.29,
+          10.73
+        ],
+        [
+          "rivals data tracker",
+          1,
+          582,
+          0.17,
+          8.71
+        ],
+        [
+          "data rivals",
+          0,
+          421,
+          0.0,
+          8.09
+        ],
+        [
+          "rivalstracker",
+          5,
+          277,
+          1.81,
+          8.75
+        ],
+        [
+          "marvel rival tracker",
+          2,
+          224,
+          0.89,
+          9.55
+        ],
+        [
+          "marvel rivals stats tracker",
+          5,
+          213,
+          2.35,
+          9.48
+        ],
+        [
+          "rival data",
+          1,
+          186,
+          0.54,
+          8.75
+        ],
+        [
+          "marvel rivals stat tracker",
+          6,
+          157,
+          3.82,
+          10.75
+        ],
+        [
+          "marvelist marvel tracker",
+          1,
+          146,
+          0.68,
+          7.24
+        ],
+        [
+          "marvel rivals player stats",
+          0,
+          137,
+          0.0,
+          10.45
+        ],
+        [
+          "tracker marvel rivals",
+          2,
+          127,
+          1.57,
+          10.87
+        ],
+        [
+          "marvel rival data",
+          0,
+          117,
+          0.0,
+          8.48
+        ],
+        [
+          "marvelrivals data",
+          0,
+          110,
+          0.0,
+          8.26
+        ],
+        [
+          "marvel rivals historial",
+          0,
+          106,
+          0.0,
+          8.76
+        ]
+      ],
+      "trackerDevice": [
+        [
+          "MOBILE",
+          195,
+          16329,
+          1.19,
+          9.04
+        ],
+        [
+          "DESKTOP",
+          72,
+          6832,
+          1.05,
+          10.69
+        ],
+        [
+          "TABLET",
+          1,
+          195,
+          0.51,
+          8.94
+        ]
+      ],
+      "trackerCountry": [
+        [
+          "sau",
+          4,
+          3002,
+          0.13,
+          8.85
+        ],
+        [
+          "mex",
+          16,
+          2516,
+          0.64,
+          8.84
+        ],
+        [
+          "fra",
+          13,
+          1729,
+          0.75,
+          8.77
+        ],
+        [
+          "usa",
+          83,
+          1666,
+          4.98,
+          13.93
+        ],
+        [
+          "ita",
+          4,
+          991,
+          0.4,
+          8.8
+        ],
+        [
+          "bra",
+          3,
+          692,
+          0.43,
+          9.41
+        ],
+        [
+          "ind",
+          5,
+          514,
+          0.97,
+          9.76
+        ],
+        [
+          "pri",
+          2,
+          512,
+          0.39,
+          8.89
+        ],
+        [
+          "nzl",
+          8,
+          507,
+          1.58,
+          8.71
+        ],
+        [
+          "gbr",
+          13,
+          493,
+          2.64,
+          11.78
+        ],
+        [
+          "isr",
+          0,
+          428,
+          0.0,
+          8.45
+        ],
+        [
+          "are",
+          6,
+          423,
+          1.42,
+          8.0
+        ]
+      ]
+    },
+    {
+      "start": "2026-10-22",
+      "end": "2026-11-18",
+      "google": [
+        125,
+        6323,
+        1.98,
+        14.66
+      ],
+      "bing": [
+        50,
+        8748
+      ],
+      "bingWeeklyPages": [
+        [
+          "/guides/rivals-tracker",
+          [
+            11,
+            1046
+          ]
+        ],
+        [
+          "/",
+          [
+            7,
+            1628
+          ]
+        ],
+        [
+          "/terms-of-service",
+          [
+            5,
+            48
+          ]
+        ],
+        [
+          "/news",
+          [
+            3,
+            335
+          ]
+        ],
+        [
+          "/heroes/daredevil/",
+          [
+            3,
+            100
+          ]
+        ],
+        [
+          "/heroes/scarlet-witch/",
+          [
+            3,
+            70
+          ]
+        ],
+        [
+          "/privacy-policy",
+          [
+            2,
+            13
+          ]
+        ],
+        [
+          "/heroes/deadpool/",
+          [
+            1,
+            447
+          ]
+        ],
+        [
+          "/heroes/spider-man/",
+          [
+            1,
+            125
+          ]
+        ],
+        [
+          "/heroes",
+          [
+            1,
+            123
+          ]
+        ],
+        [
+          "/heroes/white-fox/",
+          [
+            1,
+            77
+          ]
+        ],
+        [
+          "/heroes/blade/",
+          [
+            1,
+            64
+          ]
+        ],
+        [
+          "/heroes/mantis/",
+          [
+            1,
+            53
+          ]
+        ],
+        [
+          "/heroes/venom/",
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          "/heroes/phoenix/",
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          "/heroes/iron-man/",
+          [
+            1,
+            10
+          ]
+        ],
+        [
+          "/heroes/angela/",
+          [
+            1,
+            10
+          ]
+        ],
+        [
+          "/heroes/psylocke/",
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          "/hero-team",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "/heroes/black-cat/",
+          [
+            0,
+            172
+          ]
+        ]
+      ],
+      "ga4": [
+        [
+          417,
+          376,
+          184,
+          490,
+          11373,
+          0
+        ]
+      ],
+      "channels": [
+        [
+          "Organic Search",
+          268,
+          234,
+          139,
+          320,
+          9665,
+          0
+        ],
+        [
+          "Direct",
+          116,
+          113,
+          32,
+          132,
+          1215,
+          0
+        ],
+        [
+          "Referral",
+          22,
+          19,
+          11,
+          27,
+          447,
+          0
+        ],
+        [
+          "AI Assistant",
+          9,
+          9,
+          2,
+          11,
+          21,
+          0
+        ],
+        [
+          "Unassigned",
+          1,
+          1,
+          0,
+          0,
+          25,
+          0
+        ]
+      ],
+      "landing": [
+        [
+          "/heroes",
+          205,
+          180,
+          107,
+          245,
+          9475,
+          0
+        ],
+        [
+          "/",
+          200,
+          194,
+          74,
+          242,
+          1796,
+          0
+        ],
+        [
+          "(not set)",
+          8,
+          6,
+          2,
+          0,
+          61,
+          0
+        ],
+        [
+          "/hero-team",
+          3,
+          3,
+          1,
+          3,
+          41,
+          0
+        ]
+      ],
+      "events": [
+        [
+          "page_view",
+          490,
+          382,
+          409
+        ],
+        [
+          "session_start",
+          415,
+          382,
+          416
+        ],
+        [
+          "first_visit",
+          371,
+          371,
+          372
+        ],
+        [
+          "user_engagement",
+          301,
+          206,
+          215
+        ],
+        [
+          "scroll",
+          205,
+          171,
+          179
+        ],
+        [
+          "click",
+          23,
+          13,
+          14
+        ]
+      ],
+      "toolByLanding": [],
+      "trackerTop": [
+        [
+          "rivals data",
+          6,
+          874,
+          0.69,
+          8.85
+        ],
+        [
+          "marvel rivals tracker",
+          17,
+          614,
+          2.77,
+          13.55
+        ],
+        [
+          "marvelrivals tracker",
+          6,
+          545,
+          1.1,
+          8.13
+        ],
+        [
+          "rivals data tracker",
+          0,
+          391,
+          0.0,
+          8.24
+        ],
+        [
+          "rivals tracker",
+          6,
+          222,
+          2.7,
+          16.8
+        ],
+        [
+          "marvel rivals data",
+          1,
+          155,
+          0.65,
+          9.91
+        ],
+        [
+          "marvel rivals data tracker",
+          1,
+          122,
+          0.82,
+          8.7
+        ],
+        [
+          "marvel tracker",
+          2,
+          100,
+          2.0,
+          14.39
+        ],
+        [
+          "rivalstracker",
+          0,
+          91,
+          0.0,
+          9.88
+        ],
+        [
+          "marvel rivals stats",
+          1,
+          72,
+          1.39,
+          21.21
+        ],
+        [
+          "marvelrivals data",
+          0,
+          46,
+          0.0,
+          8.35
+        ],
+        [
+          "marvel rivals stats tracker",
+          0,
+          45,
+          0.0,
+          15.33
+        ],
+        [
+          "marvel rivals stat tracker",
+          4,
+          40,
+          10.0,
+          24.62
+        ],
+        [
+          "marvel rival tracker",
+          0,
+          38,
+          0.0,
+          20.13
+        ],
+        [
+          "rival data",
+          0,
+          26,
+          0.0,
+          8.12
+        ],
+        [
+          "rival tracker",
+          0,
+          23,
+          0.0,
+          21.96
+        ],
+        [
+          "tracker marvel rivals",
+          1,
+          18,
+          5.56,
+          22.33
+        ],
+        [
+          "marvelist marvel tracker",
+          0,
+          18,
+          0.0,
+          8.11
+        ],
+        [
+          "data rivals",
+          0,
+          17,
+          0.0,
+          11.0
+        ],
+        [
+          "rivals stats",
+          1,
+          14,
+          7.14,
+          36.64
+        ]
+      ],
+      "trackerDevice": [
+        [
+          "MOBILE",
+          47,
+          2607,
+          1.8,
+          8.99
+        ],
+        [
+          "DESKTOP",
+          17,
+          1289,
+          1.32,
+          18.08
+        ],
+        [
+          "TABLET",
+          1,
+          22,
+          4.55,
+          8.82
+        ]
+      ],
+      "trackerCountry": [
+        [
+          "usa",
+          20,
+          481,
+          4.16,
+          23.36
+        ],
+        [
+          "mex",
+          5,
+          394,
+          1.27,
+          8.58
+        ],
+        [
+          "sau",
+          3,
+          380,
+          0.79,
+          9.3
+        ],
+        [
+          "fra",
+          5,
+          247,
+          2.02,
+          10.29
+        ],
+        [
+          "twn",
+          0,
+          215,
+          0.0,
+          7.8
+        ],
+        [
+          "gbr",
+          2,
+          106,
+          1.89,
+          21.7
+        ],
+        [
+          "pol",
+          1,
+          101,
+          0.99,
+          8.18
+        ],
+        [
+          "can",
+          1,
+          78,
+          1.28,
+          17.5
+        ],
+        [
+          "egy",
+          0,
+          72,
+          0.0,
+          9.54
+        ],
+        [
+          "ita",
+          2,
+          69,
+          2.9,
+          9.97
+        ],
+        [
+          "bra",
+          1,
+          63,
+          1.59,
+          14.14
+        ],
+        [
+          "aus",
+          1,
+          59,
+          1.69,
+          21.0
+        ]
+      ]
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "google": [
+        158,
+        9470,
+        1.67,
+        10.71
+      ],
+      "bing": [
+        5,
+        789
+      ],
+      "bingWeeklyPages": [
+        [
+          "/",
+          [
+            3,
+            324
+          ]
+        ],
+        [
+          "/news",
+          [
+            1,
+            73
+          ]
+        ],
+        [
+          "/heroes/daredevil/",
+          [
+            1,
+            52
+          ]
+        ],
+        [
+          "/guides/rivals-tracker",
+          [
+            1,
+            13
+          ]
+        ],
+        [
+          "/heroes/gambit/",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "/heroes/loki/",
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          "/heroes/rogue/",
+          [
+            0,
+            40
+          ]
+        ],
+        [
+          "/terms-of-service",
+          [
+            0,
+            36
+          ]
+        ],
+        [
+          "/privacy-policy",
+          [
+            0,
+            27
+          ]
+        ],
+        [
+          "/heroes/phoenix/",
+          [
+            0,
+            18
+          ]
+        ],
+        [
+          "/heroes/black-cat/",
+          [
+            0,
+            12
+          ]
+        ],
+        [
+          "/heroes/white-fox/",
+          [
+            0,
+            12
+          ]
+        ],
+        [
+          "/heroes/scarlet-witch/",
+          [
+            0,
+            11
+          ]
+        ],
+        [
+          "/download",
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          "/heroes/iron-man/",
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          "/heroes/deadpool/",
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          "/heroes/spider-man/",
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          "/guides/video-guides",
+          [
+            0,
+            5
+          ]
+        ],
+        [
+          "/heroes/groot/",
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "ga4": [
+        [
+          277,
+          254,
+          64,
+          318,
+          1642,
+          0
+        ]
+      ],
+      "channels": [
+        [
+          "Organic Search",
+          147,
+          131,
+          49,
+          180,
+          1324,
+          0
+        ],
+        [
+          "Direct",
+          121,
+          114,
+          11,
+          126,
+          225,
+          0
+        ],
+        [
+          "AI Assistant",
+          5,
+          5,
+          3,
+          11,
+          54,
+          0
+        ],
+        [
+          "Unassigned",
+          3,
+          3,
+          0,
+          0,
+          38,
+          0
+        ],
+        [
+          "Referral",
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "landing": [
+        [
+          "/guides/rivals-tracker",
+          104,
+          95,
+          32,
+          127,
+          382,
+          0
+        ],
+        [
+          "/",
+          57,
+          54,
+          9,
+          62,
+          265,
+          0
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          21,
+          19,
+          7,
+          24,
+          77,
+          0
+        ],
+        [
+          "/heroes",
+          21,
+          21,
+          6,
+          23,
+          700,
+          0
+        ],
+        [
+          "/terms-of-service",
+          17,
+          11,
+          6,
+          25,
+          83,
+          0
+        ],
+        [
+          "/guides/heroes-guides",
+          7,
+          7,
+          0,
+          7,
+          2,
+          0
+        ],
+        [
+          "(not set)",
+          5,
+          5,
+          0,
+          0,
+          42,
+          0
+        ],
+        [
+          "/heroes/doctor-strange",
+          5,
+          5,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          "/team-composer",
+          4,
+          4,
+          1,
+          8,
+          34,
+          0
+        ],
+        [
+          "/heroes/jeff-the-land-shark",
+          3,
+          3,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          "/heroes/spider-man",
+          3,
+          3,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          "/season/data-sources",
+          3,
+          3,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          "/guides/marvel-rivals-match-history",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/guides/team-composition",
+          2,
+          2,
+          1,
+          2,
+          19,
+          0
+        ],
+        [
+          "/heroes/groot",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/heroes/hulk",
+          2,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      ],
+      "events": [
+        [
+          "page_view",
+          318,
+          254,
+          272
+        ],
+        [
+          "session_start",
+          275,
+          254,
+          274
+        ],
+        [
+          "first_visit",
+          250,
+          249,
+          249
+        ],
+        [
+          "user_engagement",
+          144,
+          119,
+          121
+        ],
+        [
+          "scroll",
+          48,
+          42,
+          42
+        ],
+        [
+          "tracker_tool_open",
+          38,
+          31,
+          32
+        ],
+        [
+          "click",
+          34,
+          27,
+          28
+        ],
+        [
+          "tracker_guide_click",
+          10,
+          8,
+          9
+        ],
+        [
+          "arcade_view",
+          1,
+          1,
+          1
+        ],
+        [
+          "planning_guide_click",
+          1,
+          1,
+          1
+        ]
+      ],
+      "toolByLanding": [
+        [
+          "/guides/rivals-tracker",
+          "tracker_tool_open",
+          31,
+          24,
+          25
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          "tracker_tool_open",
+          6,
+          6,
+          6
+        ],
+        [
+          "/team-composer",
+          "tracker_tool_open",
+          1,
+          1,
+          1
+        ]
+      ],
+      "trackerTop": [
+        [
+          "marvel rivals tracker",
+          29,
+          1132,
+          2.56,
+          9.56
+        ],
+        [
+          "rivals data",
+          4,
+          1082,
+          0.37,
+          8.87
+        ],
+        [
+          "marvel rivals data",
+          2,
+          639,
+          0.31,
+          9.46
+        ],
+        [
+          "rivals tracker",
+          9,
+          381,
+          2.36,
+          10.61
+        ],
+        [
+          "marvelrivals tracker",
+          4,
+          282,
+          1.42,
+          8.45
+        ],
+        [
+          "marvel tracker",
+          5,
+          250,
+          2.0,
+          8.24
+        ],
+        [
+          "marvel rivals stats",
+          3,
+          194,
+          1.55,
+          10.27
+        ],
+        [
+          "rivals data tracker",
+          0,
+          127,
+          0.0,
+          8.85
+        ],
+        [
+          "data rivals",
+          0,
+          105,
+          0.0,
+          9.17
+        ],
+        [
+          "marvel rivals stats tracker",
+          2,
+          98,
+          2.04,
+          9.05
+        ],
+        [
+          "marvel rival tracker",
+          1,
+          89,
+          1.12,
+          9.1
+        ],
+        [
+          "rivalstracker",
+          2,
+          74,
+          2.7,
+          9.12
+        ],
+        [
+          "tracker marvel rivals",
+          1,
+          54,
+          1.85,
+          9.59
+        ],
+        [
+          "marvel rivals analytics",
+          2,
+          44,
+          4.55,
+          7.14
+        ],
+        [
+          "marvel rivals stat tracker",
+          0,
+          42,
+          0.0,
+          11.1
+        ],
+        [
+          "marvelrivals data",
+          0,
+          33,
+          0.0,
+          8.73
+        ],
+        [
+          "marvel rivals player stats",
+          0,
+          30,
+          0.0,
+          10.57
+        ],
+        [
+          "rival data",
+          0,
+          30,
+          0.0,
+          8.73
+        ],
+        [
+          "rival tracker",
+          1,
+          28,
+          3.57,
+          12.89
+        ],
+        [
+          "marvel rivals history tracker",
+          0,
+          26,
+          0.0,
+          8.46
+        ]
+      ],
+      "trackerDevice": [
+        [
+          "MOBILE",
+          57,
+          3759,
+          1.52,
+          9.09
+        ],
+        [
+          "DESKTOP",
+          31,
+          1721,
+          1.8,
+          10.68
+        ],
+        [
+          "TABLET",
+          0,
+          45,
+          0.0,
+          9.38
+        ]
+      ],
+      "trackerCountry": [
+        [
+          "sau",
+          2,
+          579,
+          0.35,
+          8.63
+        ],
+        [
+          "fra",
+          3,
+          507,
+          0.59,
+          8.67
+        ],
+        [
+          "mex",
+          7,
+          430,
+          1.63,
+          8.98
+        ],
+        [
+          "usa",
+          20,
+          406,
+          4.93,
+          14.77
+        ],
+        [
+          "ita",
+          3,
+          181,
+          1.66,
+          9.02
+        ],
+        [
+          "pri",
+          1,
+          136,
+          0.74,
+          8.92
+        ],
+        [
+          "isr",
+          0,
+          135,
+          0.0,
+          8.87
+        ],
+        [
+          "bra",
+          0,
+          123,
+          0.0,
+          10.54
+        ],
+        [
+          "gbr",
+          5,
+          118,
+          4.24,
+          10.97
+        ],
+        [
+          "nzl",
+          1,
+          118,
+          0.85,
+          9.08
+        ],
+        [
+          "are",
+          3,
+          115,
+          2.61,
+          8.33
+        ],
+        [
+          "pol",
+          0,
+          110,
+          0.0,
+          8.85
+        ]
+      ]
+    },
+    {
+      "start": "2026-12-03",
+      "end": "2026-12-09",
+      "google": [
+        184,
+        16049,
+        1.15,
+        10.64
+      ],
+      "bing": [
+        9,
+        1310
+      ],
+      "bingWeeklyPages": [
+        [
+          "/",
+          [
+            9,
+            555
+          ]
+        ],
+        [
+          "/heroes/daredevil/",
+          [
+            1,
+            56
+          ]
+        ],
+        [
+          "/heroes/rogue/",
+          [
+            1,
+            19
+          ]
+        ],
+        [
+          "/privacy-policy",
+          [
+            1,
+            19
+          ]
+        ],
+        [
+          "/heroes/white-fox/",
+          [
+            1,
+            18
+          ]
+        ],
+        [
+          "/news",
+          [
+            0,
+            64
+          ]
+        ],
+        [
+          "/heroes/scarlet-witch/",
+          [
+            0,
+            41
+          ]
+        ],
+        [
+          "/terms-of-service",
+          [
+            0,
+            31
+          ]
+        ],
+        [
+          "/heroes/deadpool/",
+          [
+            0,
+            28
+          ]
+        ],
+        [
+          "/heroes/spider-man/",
+          [
+            0,
+            20
+          ]
+        ],
+        [
+          "/heroes/groot/",
+          [
+            0,
+            20
+          ]
+        ],
+        [
+          "/heroes",
+          [
+            0,
+            19
+          ]
+        ],
+        [
+          "/heroes/angela/",
+          [
+            0,
+            11
+          ]
+        ],
+        [
+          "/download",
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          "/heroes/venom/",
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          "/heroes/gambit/",
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          "/heroes/invisible-woman/",
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          "/heroes/loki/",
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          "/heroes/magneto/",
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          "/heroes/phoenix/",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "ga4": [
+        [
+          268,
+          253,
+          73,
+          329,
+          1567,
+          0
+        ]
+      ],
+      "channels": [
+        [
+          "Organic Search",
+          134,
+          127,
+          50,
+          176,
+          884,
+          0
+        ],
+        [
+          "Direct",
+          123,
+          115,
+          19,
+          141,
+          603,
+          0
+        ],
+        [
+          "AI Assistant",
+          7,
+          7,
+          3,
+          8,
+          72,
+          0
+        ],
+        [
+          "Referral",
+          2,
+          2,
+          1,
+          2,
+          8,
+          0
+        ],
+        [
+          "Unassigned",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "landing": [
+        [
+          "/",
+          113,
+          110,
+          24,
+          134,
+          722,
+          0
+        ],
+        [
+          "/guides/rivals-tracker",
+          70,
+          68,
+          27,
+          95,
+          354,
+          0
+        ],
+        [
+          "/heroes",
+          21,
+          20,
+          8,
+          25,
+          258,
+          0
+        ],
+        [
+          "/terms-of-service",
+          18,
+          12,
+          8,
+          28,
+          73,
+          0
+        ],
+        [
+          "/guides/heroes-guides",
+          4,
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          4,
+          3,
+          2,
+          5,
+          25,
+          0
+        ],
+        [
+          "(not set)",
+          3,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          "/hero-team",
+          3,
+          3,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          "/heroes/spider-man",
+          3,
+          3,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          "/privacy-policy",
+          3,
+          3,
+          3,
+          5,
+          87,
+          0
+        ],
+        [
+          "/guides/team-composition",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/heroes/hulk",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/heroes/jeff-the-land-shark",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/heroes/magneto",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/heroes/rocket-raccoon",
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          "/play/last-pick",
+          2,
+          2,
+          1,
+          2,
+          43,
+          0
+        ]
+      ],
+      "events": [
+        [
+          "page_view",
+          329,
+          254,
+          265
+        ],
+        [
+          "session_start",
+          269,
+          254,
+          268
+        ],
+        [
+          "first_visit",
+          250,
+          250,
+          249
+        ],
+        [
+          "user_engagement",
+          176,
+          133,
+          138
+        ],
+        [
+          "scroll",
+          85,
+          68,
+          69
+        ],
+        [
+          "tracker_tool_open",
+          30,
+          23,
+          24
+        ],
+        [
+          "click",
+          28,
+          24,
+          24
+        ],
+        [
+          "tracker_guide_click",
+          8,
+          8,
+          8
+        ],
+        [
+          "challenge_view",
+          4,
+          2,
+          3
+        ],
+        [
+          "arcade_view",
+          3,
+          3,
+          3
+        ],
+        [
+          "arcade_entry",
+          2,
+          2,
+          2
+        ],
+        [
+          "arcade_start",
+          1,
+          1,
+          1
+        ]
+      ],
+      "toolByLanding": [
+        [
+          "/guides/rivals-tracker",
+          "tracker_tool_open",
+          28,
+          22,
+          22
+        ],
+        [
+          "/guides/marvel-rivals-player-stats",
+          "tracker_tool_open",
+          2,
+          1,
+          2
+        ]
+      ],
+      "trackerTop": [
+        [
+          "rivals data",
+          3,
+          2172,
+          0.14,
+          8.85
+        ],
+        [
+          "marvel rivals tracker",
+          34,
+          1050,
+          3.24,
+          9.87
+        ],
+        [
+          "marvel rivals data",
+          0,
+          993,
+          0.0,
+          9.06
+        ],
+        [
+          "rivals tracker",
+          11,
+          409,
+          2.69,
+          10.85
+        ],
+        [
+          "marvelrivals tracker",
+          5,
+          336,
+          1.49,
+          8.24
+        ],
+        [
+          "marvel tracker",
+          1,
+          299,
+          0.33,
+          8.46
+        ],
+        [
+          "marvel rivals stats",
+          5,
+          258,
+          1.94,
+          10.38
+        ],
+        [
+          "rivals data tracker",
+          1,
+          200,
+          0.5,
+          8.65
+        ],
+        [
+          "data rivals",
+          0,
+          129,
+          0.0,
+          7.57
+        ],
+        [
+          "rival data",
+          0,
+          78,
+          0.0,
+          9.23
+        ],
+        [
+          "rivalstracker",
+          1,
+          75,
+          1.33,
+          8.91
+        ],
+        [
+          "marvel rival tracker",
+          1,
+          60,
+          1.67,
+          9.02
+        ],
+        [
+          "marvelist marvel tracker",
+          0,
+          52,
+          0.0,
+          8.12
+        ],
+        [
+          "marvel rivals stats tracker",
+          2,
+          43,
+          4.65,
+          9.56
+        ],
+        [
+          "marvel rivals historial",
+          0,
+          38,
+          0.0,
+          8.42
+        ],
+        [
+          "marvel rivals stat tracker",
+          1,
+          36,
+          2.78,
+          9.11
+        ],
+        [
+          "rivals stats",
+          0,
+          36,
+          0.0,
+          14.03
+        ],
+        [
+          "tracker marvel rivals",
+          1,
+          34,
+          2.94,
+          11.18
+        ],
+        [
+          "marvel rivals player stats",
+          0,
+          32,
+          0.0,
+          11.66
+        ],
+        [
+          "marvel rival data",
+          0,
+          28,
+          0.0,
+          8.21
+        ]
+      ],
+      "trackerDevice": [
+        [
+          "MOBILE",
+          65,
+          5219,
+          1.25,
+          9.09
+        ],
+        [
+          "DESKTOP",
+          22,
+          1899,
+          1.16,
+          10.92
+        ],
+        [
+          "TABLET",
+          1,
+          64,
+          1.56,
+          8.67
+        ]
+      ],
+      "trackerCountry": [
+        [
+          "mex",
+          3,
+          943,
+          0.32,
+          8.78
+        ],
+        [
+          "sau",
+          0,
+          871,
+          0.0,
+          8.86
+        ],
+        [
+          "usa",
+          31,
+          544,
+          5.7,
+          14.28
+        ],
+        [
+          "fra",
+          4,
+          517,
+          0.77,
+          8.81
+        ],
+        [
+          "ita",
+          1,
+          412,
+          0.24,
+          8.66
+        ],
+        [
+          "bra",
+          2,
+          247,
+          0.81,
+          9.06
+        ],
+        [
+          "nzl",
+          4,
+          172,
+          2.33,
+          8.42
+        ],
+        [
+          "ind",
+          2,
+          160,
+          1.25,
+          10.55
+        ],
+        [
+          "isr",
+          0,
+          159,
+          0.0,
+          8.35
+        ],
+        [
+          "gbr",
+          4,
+          126,
+          3.17,
+          13.06
+        ],
+        [
+          "phl",
+          0,
+          119,
+          0.0,
+          9.31
+        ],
+        [
+          "irl",
+          2,
+          116,
+          1.72,
+          8.92
+        ]
+      ]
+    }
+  ],
+  "daily": [
+    [
+      "2026-10-22",
+      2,
+      97,
+      2.062,
+      32.54,
+      0,
+      250
+    ],
+    [
+      "2026-10-23",
+      6,
+      110,
+      5.455,
+      33.34,
+      0,
+      211
+    ],
+    [
+      "2026-10-24",
+      1,
+      76,
+      1.316,
+      33.72,
+      1,
+      189
+    ],
+    [
+      "2026-10-25",
+      2,
+      80,
+      2.5,
+      25.94,
+      0,
+      185
+    ],
+    [
+      "2026-10-26",
+      4,
+      86,
+      4.651,
+      26.53,
+      2,
+      230
+    ],
+    [
+      "2026-10-27",
+      3,
+      51,
+      5.882,
+      17.55,
+      2,
+      275
+    ],
+    [
+      "2026-10-28",
+      2,
+      61,
+      3.279,
+      18.02,
+      1,
+      222
+    ],
+    [
+      "2026-10-29",
+      1,
+      85,
+      1.176,
+      17.47,
+      3,
+      314
+    ],
+    [
+      "2026-10-30",
+      2,
+      75,
+      2.667,
+      16.51,
+      0,
+      313
+    ],
+    [
+      "2026-10-31",
+      1,
+      62,
+      1.613,
+      23.48,
+      0,
+      239
+    ],
+    [
+      "2026-11-01",
+      2,
+      66,
+      3.03,
+      15.45,
+      0,
+      321
+    ],
+    [
+      "2026-11-02",
+      0,
+      80,
+      0,
+      19.55,
+      2,
+      328
+    ],
+    [
+      "2026-11-03",
+      1,
+      69,
+      1.449,
+      17.12,
+      5,
+      350
+    ],
+    [
+      "2026-11-04",
+      1,
+      74,
+      1.351,
+      18.89,
+      1,
+      323
+    ],
+    [
+      "2026-11-05",
+      3,
+      100,
+      3.0,
+      19.92,
+      3,
+      334
+    ],
+    [
+      "2026-11-06",
+      4,
+      112,
+      3.571,
+      21.25,
+      3,
+      280
+    ],
+    [
+      "2026-11-07",
+      2,
+      102,
+      1.961,
+      29.13,
+      0,
+      258
+    ],
+    [
+      "2026-11-08",
+      3,
+      86,
+      3.488,
+      26.06,
+      0,
+      377
+    ],
+    [
+      "2026-11-09",
+      1,
+      87,
+      1.149,
+      17.4,
+      2,
+      369
+    ],
+    [
+      "2026-11-10",
+      4,
+      140,
+      2.857,
+      17.92,
+      4,
+      645
+    ],
+    [
+      "2026-11-11",
+      2,
+      115,
+      1.739,
+      15.3,
+      3,
+      438
+    ],
+    [
+      "2026-11-12",
+      6,
+      164,
+      3.659,
+      17.34,
+      6,
+      380
+    ],
+    [
+      "2026-11-13",
+      8,
+      432,
+      1.852,
+      13.92,
+      0,
+      489
+    ],
+    [
+      "2026-11-14",
+      14,
+      703,
+      1.991,
+      12.99,
+      2,
+      284
+    ],
+    [
+      "2026-11-15",
+      17,
+      850,
+      2.0,
+      10.84,
+      1,
+      293
+    ],
+    [
+      "2026-11-16",
+      18,
+      720,
+      2.5,
+      10.52,
+      1,
+      304
+    ],
+    [
+      "2026-11-17",
+      9,
+      835,
+      1.078,
+      10.72,
+      3,
+      268
+    ],
+    [
+      "2026-11-18",
+      6,
+      805,
+      0.745,
+      10.61,
+      5,
+      279
+    ],
+    [
+      "2026-11-19",
+      7,
+      751,
+      0.932,
+      11.2,
+      0,
+      214
+    ],
+    [
+      "2026-11-20",
+      7,
+      977,
+      0.716,
+      11.07,
+      0,
+      270
+    ],
+    [
+      "2026-11-21",
+      7,
+      844,
+      0.829,
+      12.06,
+      3,
+      382
+    ],
+    [
+      "2026-11-22",
+      11,
+      773,
+      1.423,
+      10.39,
+      1,
+      426
+    ],
+    [
+      "2026-11-23",
+      13,
+      775,
+      1.677,
+      10.04,
+      1,
+      304
+    ],
+    [
+      "2026-11-24",
+      14,
+      1134,
+      1.235,
+      9.98,
+      5,
+      341
+    ],
+    [
+      "2026-11-25",
+      16,
+      1400,
+      1.143,
+      9.59,
+      1,
+      237
+    ],
+    [
+      "2026-11-26",
+      16,
+      1639,
+      0.976,
+      9.47,
+      3,
+      198
+    ],
+    [
+      "2026-11-27",
+      15,
+      1559,
+      0.962,
+      9.61,
+      3,
+      211
+    ],
+    [
+      "2026-11-28",
+      12,
+      1724,
+      0.696,
+      10.34,
+      5,
+      213
+    ],
+    [
+      "2026-11-29",
+      19,
+      2337,
+      0.813,
+      10.56,
+      1,
+      166
+    ],
+    [
+      "2026-11-30",
+      13,
+      2177,
+      0.597,
+      10.61,
+      2,
+      199
+    ],
+    [
+      "2026-12-01",
+      11,
+      2163,
+      0.509,
+      11.12,
+      1,
+      204
+    ],
+    [
+      "2026-12-02",
+      13,
+      2459,
+      0.529,
+      11.34,
+      0,
+      234
+    ],
+    [
+      "2026-12-03",
+      30,
+      2321,
+      1.293,
+      9.47,
+      1,
+      214
+    ],
+    [
+      "2026-12-04",
+      29,
+      2065,
+      1.404,
+      10.01,
+      2,
+      250
+    ],
+    [
+      "2026-12-05",
+      23,
+      2151,
+      1.069,
+      11.34,
+      1,
+      284
+    ],
+    [
+      "2026-12-06",
+      20,
+      2075,
+      0.964,
+      10.93,
+      0,
+      131
+    ],
+    [
+      "2026-12-07",
+      19,
+      2099,
+      0.905,
+      12.86,
+      1,
+      136
+    ],
+    [
+      "2026-12-08",
+      38,
+      2636,
+      1.442,
+      9.72,
+      2,
+      164
+    ],
+    [
+      "2026-12-09",
+      25,
+      2702,
+      0.925,
+      10.5,
+      2,
+      131
+    ],
+    [
+      "2026-12-10",
+      25,
+      1810,
+      1.381,
+      11.39,
+      1,
+      110
+    ],
+    [
+      "2026-12-11",
+      24,
+      1372,
+      1.749,
+      11.42,
+      1,
+      147
+    ],
+    [
+      "2026-12-12",
+      19,
+      1466,
+      1.296,
+      10.83,
+      0,
+      68
+    ],
+    [
+      "2026-12-13",
+      17,
+      1250,
+      1.36,
+      10.25,
+      0,
+      109
+    ],
+    [
+      "2026-12-14",
+      23,
+      1251,
+      1.839,
+      10.49,
+      2,
+      117
+    ],
+    [
+      "2026-12-15",
+      28,
+      1271,
+      2.203,
+      10.33,
+      1,
+      122
+    ],
+    [
+      "2026-12-16",
+      22,
+      1050,
+      2.095,
+      9.73,
+      0,
+      116
+    ]
+  ],
+  "pages": [
+    {
+      "url": "/guides/rivals-tracker",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/rivals-tracker",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 77,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/rivals-tracker",
+      "lastCrawlUTC": "2026-12-17T21:04:51Z",
+      "title": "Marvel Rivals Tracker Guide: Player Stats & Match History",
+      "search": [
+        [
+          311,
+          25578,
+          1.22,
+          9.78
+        ],
+        [
+          81,
+          4262,
+          1.9,
+          12.28
+        ],
+        [
+          99,
+          6065,
+          1.63,
+          9.77
+        ],
+        [
+          103,
+          7975,
+          1.29,
+          9.93
+        ]
+      ]
+    },
+    {
+      "url": "/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 77,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/",
+      "lastCrawlUTC": "2026-12-12T19:06:54Z",
+      "title": "Marvel Rivals Guides, Heroes & Team Tracker | Independent Fan Guide",
+      "search": [
+        [
+          72,
+          13151,
+          0.55,
+          9.19
+        ],
+        [
+          24,
+          1142,
+          2.1,
+          15.54
+        ],
+        [
+          8,
+          1106,
+          0.72,
+          12.41
+        ],
+        [
+          27,
+          5610,
+          0.48,
+          8.68
+        ]
+      ]
+    },
+    {
+      "url": "/terms-of-service",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/terms-of-service",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 77,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/terms-of-service",
+      "lastCrawlUTC": "2026-11-29T23:36:07Z",
+      "title": "Site Terms — MarvelRivals.net Fan Site",
+      "search": [
+        [
+          45,
+          566,
+          7.95,
+          4.41
+        ],
+        [
+          6,
+          126,
+          4.76,
+          5.99
+        ],
+        [
+          10,
+          113,
+          8.85,
+          3.05
+        ],
+        [
+          24,
+          308,
+          7.79,
+          4.08
+        ]
+      ]
+    },
+    {
+      "url": "/heroes",
+      "sitemap": false,
+      "http": "200",
+      "canonical": "/heroes/",
+      "h1": 1,
+      "analytics": "主 ID",
+      "inlinks": 0,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes",
+      "lastCrawlUTC": "2026-12-17T15:38:22Z",
+      "title": "Marvel Rivals - Heroes Gallery",
+      "search": [
+        [
+          27,
+          1521,
+          1.78,
+          16.17
+        ],
+        [
+          5,
+          224,
+          2.23,
+          30.11
+        ],
+        [
+          14,
+          471,
+          2.97,
+          10.94
+        ],
+        [
+          5,
+          493,
+          1.01,
+          18.95
+        ]
+      ]
+    },
+    {
+      "url": "/guides/marvel-rivals-player-stats",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/marvel-rivals-player-stats",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 14,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/marvel-rivals-player-stats",
+      "lastCrawlUTC": "2026-12-10T04:05:20Z",
+      "title": "Marvel Rivals Player Stats: UID Lookup & Profile Guide",
+      "search": [
+        [
+          18,
+          457,
+          3.94,
+          12.02
+        ],
+        null,
+        [
+          18,
+          457,
+          3.94,
+          12.02
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/download",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/download",
+      "h1": 1,
+      "analytics": "其他 ID",
+      "inlinks": 72,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/download",
+      "lastCrawlUTC": "2026-12-10T15:34:12Z",
+      "title": "Marvel Rivals Download - PC, PlayStation, Xbox & Epic Games",
+      "search": [
+        [
+          16,
+          449,
+          3.56,
+          13.31
+        ],
+        [
+          3,
+          94,
+          3.19,
+          23.69
+        ],
+        [
+          4,
+          143,
+          2.8,
+          10.9
+        ],
+        [
+          10,
+          143,
+          6.99,
+          13.48
+        ]
+      ]
+    },
+    {
+      "url": "/privacy-policy",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/privacy-policy",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 77,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/privacy-policy",
+      "lastCrawlUTC": "2026-11-27T21:02:32Z",
+      "title": "Privacy Policy — MarvelRivals.net Fan Site",
+      "search": [
+        [
+          15,
+          254,
+          5.91,
+          6.62
+        ],
+        [
+          2,
+          49,
+          4.08,
+          6.67
+        ],
+        [
+          2,
+          51,
+          3.92,
+          5.1
+        ],
+        [
+          10,
+          104,
+          9.62,
+          6.78
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/cyclops/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/cyclops/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 6,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/cyclops/",
+      "lastCrawlUTC": "2026-12-14T01:41:29Z",
+      "title": "Cyclops Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          3,
+          249,
+          1.2,
+          21.89
+        ],
+        [
+          0,
+          29,
+          0.0,
+          34.45
+        ],
+        [
+          0,
+          59,
+          0.0,
+          16.34
+        ],
+        [
+          1,
+          93,
+          1.08,
+          27.54
+        ]
+      ]
+    },
+    {
+      "url": "/hero-team",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/hero-team",
+      "h1": 1,
+      "analytics": "主 ID",
+      "inlinks": 0,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/hero-team",
+      "lastCrawlUTC": "2026-11-17T12:06:04Z",
+      "title": "Marvel Rivals - Hero Teams",
+      "search": [
+        [
+          3,
+          161,
+          1.86,
+          25.87
+        ],
+        [
+          0,
+          31,
+          0.0,
+          31.23
+        ],
+        [
+          0,
+          26,
+          0.0,
+          15.12
+        ],
+        [
+          2,
+          54,
+          3.7,
+          27.13
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/black-cat/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/black-cat/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 27,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/black-cat/",
+      "lastCrawlUTC": "2026-11-29T09:03:32Z",
+      "title": "Black Cat Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          2,
+          705,
+          0.28,
+          15.58
+        ],
+        [
+          2,
+          80,
+          2.5,
+          31.94
+        ],
+        [
+          0,
+          157,
+          0.0,
+          12.32
+        ],
+        [
+          0,
+          232,
+          0.0,
+          17.54
+        ]
+      ]
+    },
+    {
+      "url": "/guides/heroes-guides",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/heroes-guides",
+      "h1": 0,
+      "analytics": "共享脚本",
+      "inlinks": 72,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/heroes-guides",
+      "lastCrawlUTC": "2026-12-14T00:26:29Z",
+      "title": "Marvel Rivals - Game Guides & Tips",
+      "search": [
+        [
+          1,
+          91,
+          1.1,
+          36.82
+        ],
+        [
+          0,
+          13,
+          0.0,
+          31.31
+        ],
+        [
+          0,
+          14,
+          0.0,
+          29.29
+        ],
+        [
+          1,
+          39,
+          2.56,
+          35.85
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/elsa-bloodstone/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/elsa-bloodstone/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/elsa-bloodstone/",
+      "lastCrawlUTC": "2026-11-30T07:00:38Z",
+      "title": "Elsa Bloodstone Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          1,
+          48,
+          2.08,
+          8.9
+        ],
+        [
+          0,
+          8,
+          0.0,
+          10.12
+        ],
+        [
+          0,
+          14,
+          0.0,
+          8.36
+        ],
+        [
+          1,
+          17,
+          5.88,
+          10.18
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/gambit/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/gambit/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 12,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/gambit/",
+      "lastCrawlUTC": "2026-11-16T11:19:16Z",
+      "title": "Gambit Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          1,
+          520,
+          0.19,
+          22.73
+        ],
+        [
+          0,
+          41,
+          0.0,
+          17.54
+        ],
+        [
+          1,
+          151,
+          0.66,
+          16.87
+        ],
+        [
+          0,
+          140,
+          0.0,
+          27.89
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/the-punisher/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/the-punisher/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/the-punisher/",
+      "lastCrawlUTC": "2026-08-30T18:12:05Z",
+      "title": "The Punisher Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          1,
+          93,
+          1.08,
+          11.44
+        ],
+        [
+          0,
+          10,
+          0.0,
+          13.3
+        ],
+        [
+          1,
+          31,
+          3.23,
+          10.97
+        ],
+        [
+          0,
+          31,
+          0.0,
+          13.68
+        ]
+      ]
+    },
+    {
+      "url": "/season/data-sources",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/season/data-sources",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 7,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/season/data-sources",
+      "lastCrawlUTC": "2026-12-13T01:06:15Z",
+      "title": "Marvel Rivals Planning Data & Source Policy",
+      "search": [
+        [
+          1,
+          23,
+          4.35,
+          21.0
+        ],
+        null,
+        [
+          1,
+          23,
+          4.35,
+          21.0
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/play/last-pick/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/play/last-pick/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 4,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/play/last-pick/",
+      "lastCrawlUTC": "2026-12-08T06:01:38Z",
+      "title": "Last Pick — Marvel Rivals Five-Round Team Draft Game",
+      "search": [
+        [
+          1,
+          3,
+          33.33,
+          7.67
+        ],
+        null,
+        [
+          1,
+          3,
+          33.33,
+          7.67
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/guides/marvel-rivals-match-history",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/marvel-rivals-match-history",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 3,
+      "coverage": "URL is unknown to Google",
+      "googleCanonical": null,
+      "lastCrawlUTC": null,
+      "title": "Marvel Rivals Match History: How to View & Fix Missing Matches",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/team-composer",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/team-composer",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 73,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/team-composer",
+      "lastCrawlUTC": "2026-12-13T03:05:23Z",
+      "title": "Marvel Rivals Team Composer | Six-Hero Role Coverage Checker",
+      "search": [
+        [
+          0,
+          5,
+          0.0,
+          16.4
+        ],
+        null,
+        [
+          0,
+          5,
+          0.0,
+          16.4
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/play/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/play/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 77,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/play/",
+      "lastCrawlUTC": "2026-12-08T07:04:37Z",
+      "title": "Marvel Rivals Fan Arcade | Four Free Daily Puzzle Games",
+      "search": [
+        [
+          0,
+          6,
+          0.0,
+          6.0
+        ],
+        null,
+        [
+          0,
+          5,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          1,
+          0.0,
+          11.0
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/",
+      "h1": 1,
+      "analytics": "主 ID",
+      "inlinks": 72,
+      "coverage": "Discovered - currently not indexed",
+      "googleCanonical": null,
+      "lastCrawlUTC": null,
+      "title": "Marvel Rivals - Heroes Gallery",
+      "search": [
+        [
+          0,
+          13,
+          0.0,
+          4.15
+        ],
+        [
+          0,
+          7,
+          0.0,
+          1.0
+        ],
+        [
+          0,
+          3,
+          0.0,
+          2.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          3.4
+        ]
+      ]
+    },
+    {
+      "url": "/season/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/season/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 72,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/season/",
+      "lastCrawlUTC": "2026-12-13T00:00:47Z",
+      "title": "Marvel Rivals Season & Team Planning Hub | Lineups, Roles & Maps",
+      "search": [
+        [
+          0,
+          8,
+          0.0,
+          18.0
+        ],
+        null,
+        [
+          0,
+          8,
+          0.0,
+          18.0
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/news",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/news",
+      "h1": 1,
+      "analytics": "其他 ID",
+      "inlinks": 0,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/news",
+      "lastCrawlUTC": "2026-12-13T03:20:06Z",
+      "title": "Marvel Rivals News - Latest Updates and Announcements",
+      "search": [
+        [
+          0,
+          159,
+          0.0,
+          17.13
+        ],
+        [
+          0,
+          20,
+          0.0,
+          22.4
+        ],
+        [
+          0,
+          47,
+          0.0,
+          15.83
+        ],
+        [
+          0,
+          69,
+          0.0,
+          17.57
+        ]
+      ]
+    },
+    {
+      "url": "/play/last-slot/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/play/last-slot/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 19,
+      "coverage": "URL is unknown to Google",
+      "googleCanonical": null,
+      "lastCrawlUTC": null,
+      "title": "Last Slot: A Daily Marvel Rivals Puzzle | Three Turns to Rescue",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/guides/ranked-team-comps",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/ranked-team-comps",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 4,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/ranked-team-comps",
+      "lastCrawlUTC": "2026-12-08T07:59:58Z",
+      "title": "Marvel Rivals Ranked Team Comps | Lineup Examples & Fight Plans",
+      "search": [
+        [
+          0,
+          3,
+          0.0,
+          65.0
+        ],
+        null,
+        [
+          0,
+          3,
+          0.0,
+          65.0
+        ],
+        null
+      ]
+    },
+    {
+      "url": "/heroes/captain-america/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/captain-america/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 14,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/captain-america/",
+      "lastCrawlUTC": "2026-11-27T19:19:25Z",
+      "title": "Captain America Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          69,
+          0.0,
+          19.74
+        ],
+        null,
+        null,
+        [
+          0,
+          40,
+          0.0,
+          22.18
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/jeff-the-land-shark/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/jeff-the-land-shark/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/jeff-the-land-shark/",
+      "lastCrawlUTC": "2026-12-12T16:28:36Z",
+      "title": "Jeff The Land Shark Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          37,
+          0.0,
+          16.89
+        ],
+        [
+          1,
+          3,
+          33.33,
+          16.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          16.6
+        ],
+        [
+          0,
+          19,
+          0.0,
+          18.47
+        ]
+      ]
+    },
+    {
+      "url": "/guides/hero-role-guide",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/hero-role-guide",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 3,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/hero-role-guide",
+      "lastCrawlUTC": "2026-12-08T05:05:10Z",
+      "title": "Marvel Rivals Hero Roles Guide | Vanguard, Duelist & Strategist",
+      "search": [
+        [
+          0,
+          28,
+          0.0,
+          24.04
+        ],
+        null,
+        [
+          0,
+          24,
+          0.0,
+          26.71
+        ],
+        [
+          0,
+          4,
+          0.0,
+          8.0
+        ]
+      ]
+    },
+    {
+      "url": "/guides/video-guides",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/video-guides",
+      "h1": 1,
+      "analytics": "其他 ID",
+      "inlinks": 0,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/video-guides",
+      "lastCrawlUTC": "2026-12-12T20:21:53Z",
+      "title": "Marvel Rivals - Video Guides",
+      "search": [
+        [
+          0,
+          21,
+          0.0,
+          26.19
+        ],
+        [
+          0,
+          2,
+          0.0,
+          53.0
+        ],
+        [
+          0,
+          4,
+          0.0,
+          8.0
+        ],
+        [
+          0,
+          8,
+          0.0,
+          34.25
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/adam-warlock/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/adam-warlock/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 11,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/adam-warlock/",
+      "lastCrawlUTC": "2026-10-23T11:13:56Z",
+      "title": "Adam Warlock Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          36,
+          0.0,
+          17.25
+        ],
+        [
+          0,
+          6,
+          0.0,
+          9.5
+        ],
+        [
+          0,
+          8,
+          0.0,
+          11.88
+        ],
+        [
+          0,
+          16,
+          0.0,
+          14.56
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/angela/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/angela/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 15,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/angela/",
+      "lastCrawlUTC": "2026-09-29T05:01:03Z",
+      "title": "Angela Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          8,
+          0.0,
+          6.5
+        ],
+        [
+          0,
+          1,
+          0.0,
+          11.0
+        ],
+        [
+          0,
+          1,
+          0.0,
+          11.0
+        ],
+        [
+          0,
+          3,
+          0.0,
+          2.67
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/black-panther/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/black-panther/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 26,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/black-panther/",
+      "lastCrawlUTC": "2026-10-18T11:21:29Z",
+      "title": "Black Panther Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          41,
+          0.0,
+          16.59
+        ],
+        [
+          0,
+          17,
+          0.0,
+          42.71
+        ],
+        [
+          0,
+          10,
+          0.0,
+          12.8
+        ],
+        [
+          0,
+          15,
+          0.0,
+          20.73
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/black-widow/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/black-widow/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 26,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/black-widow/",
+      "lastCrawlUTC": "2026-11-27T19:33:58Z",
+      "title": "Black Widow Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          13,
+          0.0,
+          19.08
+        ],
+        [
+          0,
+          4,
+          0.0,
+          9.25
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/blade/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/blade/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 27,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/blade/",
+      "lastCrawlUTC": "2026-12-14T07:06:33Z",
+      "title": "Blade Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          258,
+          0.0,
+          14.53
+        ],
+        [
+          0,
+          1,
+          0.0,
+          7.0
+        ],
+        [
+          0,
+          70,
+          0.0,
+          13.33
+        ],
+        [
+          0,
+          53,
+          0.0,
+          12.19
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/cloak-and-dagger/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/cloak-and-dagger/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 11,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/cloak-and-dagger/",
+      "lastCrawlUTC": "2026-09-28T21:56:59Z",
+      "title": "Cloak & Dagger Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          35,
+          0.0,
+          10.63
+        ],
+        [
+          0,
+          1,
+          0.0,
+          11.0
+        ],
+        [
+          0,
+          7,
+          0.0,
+          11.0
+        ],
+        [
+          0,
+          15,
+          0.0,
+          13.33
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/daredevil/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/daredevil/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/daredevil/",
+      "lastCrawlUTC": "2026-11-27T19:10:02Z",
+      "title": "Daredevil Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          112,
+          0.0,
+          16.7
+        ],
+        null,
+        null,
+        [
+          0,
+          40,
+          0.0,
+          14.55
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/deadpool/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/deadpool/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 26,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/deadpool/",
+      "lastCrawlUTC": "2026-08-30T21:58:47Z",
+      "title": "Deadpool Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/devil-dinosaur/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/devil-dinosaur/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 15,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/devil-dinosaur/",
+      "lastCrawlUTC": "2026-11-28T02:59:58Z",
+      "title": "Devil Dinosaur Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          47,
+          0.0,
+          13.19
+        ],
+        null,
+        [
+          0,
+          16,
+          0.0,
+          13.25
+        ],
+        [
+          0,
+          27,
+          0.0,
+          13.93
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/doctor-strange/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/doctor-strange/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 6,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/doctor-strange/",
+      "lastCrawlUTC": "2026-09-29T07:48:08Z",
+      "title": "Doctor Strange Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          97,
+          0.0,
+          10.8
+        ],
+        [
+          0,
+          12,
+          0.0,
+          21.25
+        ],
+        [
+          0,
+          22,
+          0.0,
+          9.41
+        ],
+        [
+          0,
+          27,
+          0.0,
+          12.56
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/emma-frost/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/emma-frost/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/emma-frost/",
+      "lastCrawlUTC": "2026-11-30T08:21:02Z",
+      "title": "Emma Frost Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          72,
+          0.0,
+          10.19
+        ],
+        [
+          0,
+          12,
+          0.0,
+          9.17
+        ],
+        [
+          0,
+          14,
+          0.0,
+          8.29
+        ],
+        [
+          0,
+          21,
+          0.0,
+          8.29
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/groot/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/groot/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/groot/",
+      "lastCrawlUTC": "2026-08-23T11:00:02Z",
+      "title": "Groot Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          16,
+          0.0,
+          21.19
+        ],
+        [
+          0,
+          2,
+          0.0,
+          9.0
+        ],
+        [
+          0,
+          1,
+          0.0,
+          6.0
+        ],
+        [
+          0,
+          6,
+          0.0,
+          20.83
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/hawkeye/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/hawkeye/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/hawkeye/",
+      "lastCrawlUTC": "2026-11-16T20:55:44Z",
+      "title": "Hawkeye Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          58,
+          0.0,
+          14.78
+        ],
+        [
+          0,
+          5,
+          0.0,
+          9.2
+        ],
+        [
+          0,
+          7,
+          0.0,
+          11.86
+        ],
+        [
+          0,
+          20,
+          0.0,
+          19.2
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/hela/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/hela/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/hela/",
+      "lastCrawlUTC": "2026-12-08T07:08:49Z",
+      "title": "Hela Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          62,
+          0.0,
+          19.52
+        ],
+        null,
+        [
+          0,
+          49,
+          0.0,
+          19.82
+        ],
+        [
+          0,
+          13,
+          0.0,
+          18.38
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/hulk/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/hulk/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/hulk/",
+      "lastCrawlUTC": "2026-11-14T22:13:23Z",
+      "title": "Hulk Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        [
+          0,
+          5,
+          0.0,
+          18.2
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/human-torch/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/human-torch/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/human-torch/",
+      "lastCrawlUTC": "2026-10-23T06:47:26Z",
+      "title": "Human Torch Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          45,
+          0.0,
+          15.18
+        ],
+        [
+          0,
+          2,
+          0.0,
+          5.5
+        ],
+        [
+          0,
+          11,
+          0.0,
+          11.36
+        ],
+        [
+          0,
+          10,
+          0.0,
+          20.4
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/invisible-woman/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/invisible-woman/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 6,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/invisible-woman/",
+      "lastCrawlUTC": "2026-11-16T18:32:59Z",
+      "title": "Invisible Woman Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          52,
+          0.0,
+          16.69
+        ],
+        [
+          0,
+          1,
+          0.0,
+          10.0
+        ],
+        [
+          0,
+          12,
+          0.0,
+          13.0
+        ],
+        [
+          0,
+          13,
+          0.0,
+          18.85
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/iron-fist/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/iron-fist/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/iron-fist/",
+      "lastCrawlUTC": "2026-11-30T10:51:04Z",
+      "title": "Iron Fist Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          42,
+          0.0,
+          14.64
+        ],
+        [
+          0,
+          3,
+          0.0,
+          8.67
+        ],
+        [
+          0,
+          12,
+          0.0,
+          8.42
+        ],
+        [
+          0,
+          20,
+          0.0,
+          19.85
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/iron-man/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/iron-man/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/iron-man/",
+      "lastCrawlUTC": "2026-11-27T22:17:32Z",
+      "title": "Iron Man Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          54,
+          0.0,
+          7.67
+        ],
+        [
+          0,
+          7,
+          0.0,
+          8.29
+        ],
+        [
+          0,
+          15,
+          0.0,
+          10.73
+        ],
+        [
+          0,
+          13,
+          0.0,
+          7.54
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/loki/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/loki/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/loki/",
+      "lastCrawlUTC": "2026-10-01T08:55:57Z",
+      "title": "Loki Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          40,
+          0.0,
+          11.5
+        ],
+        [
+          0,
+          3,
+          0.0,
+          6.33
+        ],
+        [
+          0,
+          13,
+          0.0,
+          9.69
+        ],
+        [
+          0,
+          11,
+          0.0,
+          12.09
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/luna-snow/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/luna-snow/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/luna-snow/",
+      "lastCrawlUTC": "2026-11-18T11:38:40Z",
+      "title": "Luna Snow Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          41,
+          0.0,
+          21.9
+        ],
+        [
+          0,
+          5,
+          0.0,
+          7.4
+        ],
+        [
+          0,
+          10,
+          0.0,
+          24.9
+        ],
+        [
+          0,
+          16,
+          0.0,
+          27.56
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/magik/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/magik/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/magik/",
+      "lastCrawlUTC": "2026-10-21T23:06:47Z",
+      "title": "Magik Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        [
+          0,
+          3,
+          0.0,
+          47.0
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/magneto/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/magneto/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 3,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/magneto/",
+      "lastCrawlUTC": "2026-10-21T09:00:50Z",
+      "title": "Magneto Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/mantis/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/mantis/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/mantis/",
+      "lastCrawlUTC": "2026-09-28T22:56:47Z",
+      "title": "Mantis Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          50,
+          0.0,
+          9.62
+        ],
+        [
+          0,
+          12,
+          0.0,
+          8.17
+        ],
+        [
+          0,
+          7,
+          0.0,
+          8.57
+        ],
+        [
+          0,
+          14,
+          0.0,
+          12.86
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/mister-fantastic/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/mister-fantastic/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/mister-fantastic/",
+      "lastCrawlUTC": "2026-11-27T21:13:08Z",
+      "title": "Mister Fantastic Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          77,
+          0.0,
+          20.62
+        ],
+        null,
+        null,
+        [
+          0,
+          37,
+          0.0,
+          26.51
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/moon-knight/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/moon-knight/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/moon-knight/",
+      "lastCrawlUTC": "2026-09-29T03:46:03Z",
+      "title": "Moon Knight Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/namor/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/namor/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/namor/",
+      "lastCrawlUTC": "2026-11-27T20:19:18Z",
+      "title": "Namor Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          19,
+          0.0,
+          20.84
+        ],
+        null,
+        null,
+        [
+          0,
+          4,
+          0.0,
+          23.75
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/peni-parker/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/peni-parker/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/peni-parker/",
+      "lastCrawlUTC": "2026-11-27T19:57:02Z",
+      "title": "Peni Parker Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          50,
+          0.0,
+          23.68
+        ],
+        null,
+        null,
+        [
+          0,
+          28,
+          0.0,
+          23.04
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/phoenix/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/phoenix/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/phoenix/",
+      "lastCrawlUTC": "2026-09-29T09:03:08Z",
+      "title": "Phoenix Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          64,
+          0.0,
+          14.05
+        ],
+        [
+          2,
+          19,
+          10.53,
+          19.32
+        ],
+        [
+          0,
+          15,
+          0.0,
+          11.13
+        ],
+        [
+          0,
+          27,
+          0.0,
+          13.7
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/psylocke/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/psylocke/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/psylocke/",
+      "lastCrawlUTC": "2026-10-21T00:55:01Z",
+      "title": "Psylocke Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/rocket-raccoon/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/rocket-raccoon/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/rocket-raccoon/",
+      "lastCrawlUTC": "2026-11-06T09:57:42Z",
+      "title": "Rocket Raccoon Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/rogue/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/rogue/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/rogue/",
+      "lastCrawlUTC": "2026-10-20T09:52:46Z",
+      "title": "Rogue Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          19,
+          0.0,
+          11.26
+        ],
+        [
+          0,
+          9,
+          0.0,
+          8.44
+        ],
+        [
+          0,
+          5,
+          0.0,
+          7.8
+        ],
+        [
+          0,
+          5,
+          0.0,
+          21.2
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/scarlet-witch/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/scarlet-witch/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/scarlet-witch/",
+      "lastCrawlUTC": "2026-10-23T15:32:26Z",
+      "title": "Scarlet Witch Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/spider-man/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/spider-man/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/spider-man/",
+      "lastCrawlUTC": "2026-11-05T01:51:30Z",
+      "title": "Spider-Man Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        [
+          0,
+          1,
+          0.0,
+          10.0
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/squirrel-girl/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/squirrel-girl/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/squirrel-girl/",
+      "lastCrawlUTC": "2026-09-29T04:23:33Z",
+      "title": "Squirrel Girl Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/star-lord/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/star-lord/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/star-lord/",
+      "lastCrawlUTC": "2026-11-27T20:06:55Z",
+      "title": "Star-Lord Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          49,
+          0.0,
+          17.76
+        ],
+        null,
+        null,
+        [
+          0,
+          24,
+          0.0,
+          14.21
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/storm/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/storm/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/storm/",
+      "lastCrawlUTC": "2026-08-24T23:49:52Z",
+      "title": "Storm Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/the-thing/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/the-thing/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/the-thing/",
+      "lastCrawlUTC": "2026-12-12T23:24:14Z",
+      "title": "The Thing Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          34,
+          0.0,
+          11.32
+        ],
+        null,
+        [
+          0,
+          17,
+          0.0,
+          7.12
+        ],
+        [
+          0,
+          10,
+          0.0,
+          21.5
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/thor/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/thor/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/thor/",
+      "lastCrawlUTC": "2026-12-05T14:10:19Z",
+      "title": "Thor Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          35,
+          0.0,
+          14.49
+        ],
+        [
+          0,
+          12,
+          0.0,
+          13.25
+        ],
+        null,
+        [
+          0,
+          15,
+          0.0,
+          10.8
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/ultron/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/ultron/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/ultron/",
+      "lastCrawlUTC": "2026-11-28T08:55:05Z",
+      "title": "Ultron Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          39,
+          0.0,
+          12.13
+        ],
+        [
+          0,
+          8,
+          0.0,
+          8.38
+        ],
+        [
+          0,
+          6,
+          0.0,
+          13.17
+        ],
+        [
+          0,
+          13,
+          0.0,
+          16.46
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/venom/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/venom/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/venom/",
+      "lastCrawlUTC": "2026-09-19T07:45:35Z",
+      "title": "Venom Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/white-fox/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/white-fox/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/white-fox/",
+      "lastCrawlUTC": "2026-11-27T20:25:02Z",
+      "title": "White Fox Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          355,
+          0.0,
+          30.1
+        ],
+        [
+          0,
+          83,
+          0.0,
+          51.63
+        ],
+        [
+          0,
+          94,
+          0.0,
+          25.54
+        ],
+        [
+          0,
+          106,
+          0.0,
+          29.99
+        ]
+      ]
+    },
+    {
+      "url": "/heroes/winter-soldier/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/winter-soldier/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Crawled - currently not indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/winter-soldier/",
+      "lastCrawlUTC": "2026-10-21T07:45:50Z",
+      "title": "Winter Soldier Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/heroes/wolverine/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/heroes/wolverine/",
+      "h1": 1,
+      "analytics": "未检出",
+      "inlinks": 1,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/heroes/wolverine/",
+      "lastCrawlUTC": "2026-12-17T22:19:51Z",
+      "title": "Wolverine Marvel Rivals Guide - Abilities, Weapons, Role & Tips",
+      "search": [
+        [
+          0,
+          192,
+          0.0,
+          12.57
+        ],
+        null,
+        [
+          0,
+          52,
+          0.0,
+          10.98
+        ],
+        [
+          0,
+          88,
+          0.0,
+          12.48
+        ]
+      ]
+    },
+    {
+      "url": "/guides/team-composition",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/team-composition",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 7,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/team-composition",
+      "lastCrawlUTC": "2026-12-08T06:44:51Z",
+      "title": "Marvel Rivals Team Composition Guide | Build a Six-Player Plan",
+      "search": [
+        [
+          0,
+          24,
+          0.0,
+          19.04
+        ],
+        null,
+        [
+          0,
+          18,
+          0.0,
+          13.94
+        ],
+        [
+          0,
+          6,
+          0.0,
+          34.33
+        ]
+      ]
+    },
+    {
+      "url": "/guides/marvel-rivals-map-guide",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/marvel-rivals-map-guide",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 5,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/guides/marvel-rivals-map-guide",
+      "lastCrawlUTC": "2026-12-08T07:20:30Z",
+      "title": "Marvel Rivals Map Guide | Objectives, Routes & Team Planning",
+      "search": [
+        [
+          0,
+          63,
+          0.0,
+          19.17
+        ],
+        null,
+        [
+          0,
+          54,
+          0.0,
+          16.67
+        ],
+        [
+          0,
+          9,
+          0.0,
+          34.22
+        ]
+      ]
+    },
+    {
+      "url": "/guides/thebes-map-guide",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/guides/thebes-map-guide",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 3,
+      "coverage": "URL is unknown to Google",
+      "googleCanonical": null,
+      "lastCrawlUTC": null,
+      "title": "Marvel Rivals Thebes Guide | Historical Launch Details & Route Worksheet",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/patches/20260723-patch-notes",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/patches/20260723-patch-notes",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 4,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/patches/20260723-patch-notes",
+      "lastCrawlUTC": "2026-12-14T08:21:35Z",
+      "title": "Marvel Rivals Version 20260723 Patch Notes | Historical Source Guide",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/patches/official-source-review-2026-07",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/patches/official-source-review-2026-07",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 2,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/patches/official-source-review-2026-07",
+      "lastCrawlUTC": "2026-12-13T23:11:27Z",
+      "title": "Marvel Rivals July 2026 Source Review | Historical Publication Record",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/play/hero-signal/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/play/hero-signal/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 4,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/play/hero-signal/",
+      "lastCrawlUTC": "2026-12-08T06:54:42Z",
+      "title": "Hero Signal — Daily Marvel Rivals Hero Guessing Game",
+      "search": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "url": "/play/rescue-relay/",
+      "sitemap": true,
+      "http": "200",
+      "canonical": "/play/rescue-relay/",
+      "h1": 1,
+      "analytics": "共享脚本",
+      "inlinks": 4,
+      "coverage": "Submitted and indexed",
+      "googleCanonical": "https://marvelrivals.net/play/rescue-relay/",
+      "lastCrawlUTC": "2026-12-08T07:40:13Z",
+      "title": "Rescue Relay — Daily Pipe Rotation Rescue Puzzle",
+      "search": [
+        [
+          0,
+          10,
+          0.0,
+          6.1
+        ],
+        null,
+        [
+          0,
+          9,
+          0.0,
+          6.11
+        ],
+        [
+          0,
+          1,
+          0.0,
+          6.0
+        ]
+      ]
+    }
+  ]
+}

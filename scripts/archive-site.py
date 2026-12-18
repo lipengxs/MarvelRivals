@@ -40,7 +40,8 @@ def exists(url):
     name = unquote(urlparse(url).path).lstrip('/')
     return any(candidate in names for candidate in [name, name + '.html', name.rstrip('/') + '/index.html' if name else 'index.html'])
 
-website_menu = [('/heroes/', 'Heroes'), ('/guides/heroes-guides', 'Guides'),
+gallery = '/heroes' if 'https://marvelrivals.net/heroes</loc>' in (site / 'sitemap.xml').read_text() else '/heroes/'
+website_menu = [(gallery, 'Heroes'), ('/guides/heroes-guides', 'Guides'),
                 ('/team-composer', 'Teams'), ('/guides/rivals-tracker', 'Tracker'),
                 ('/play/', 'Games'), ('/download', 'Download')]
 game_menu = [('/play/', 'All Games'), ('/play/last-slot/', 'Last Slot'),
@@ -144,7 +145,6 @@ result = dict(archive=str(archive), MiB=round(archive.stat().st_size / 1024**2, 
     'Upload the ZIP, or the contents of site/, to your existing static hosting.\n'
     'The ZIP has index.html at its root. Do not upload this entire output folder.\n'
     'All baseline files, hero pages, planning pages and Last Slot calendar are retained.\n'
-    'This package adds a unified shell, a game hub and three new games.\n'
-    'Added tutorial, planning and game pages include the existing Adsterra banner.\n'
+    'See upload-report.json for the file list and archive-report.json for checks.\n'
     'No production deployment was performed. Keep the previous ZIP for rollback.\n')
 print(json.dumps(result, indent=2))

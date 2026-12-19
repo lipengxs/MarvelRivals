@@ -4,9 +4,20 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
-  window.gtag('config', 'G-9H4TYXV5E9');
+  // Strip lookup terms, query strings and fragments from page and referral URLs.
+  const cleanUrl = value => {
+    if (!value) return '';
+    try {
+      const url = new URL(value);
+      return url.origin + url.pathname;
+    } catch { return ''; }
+  };
+  window.gtag('config', 'G-9H4TYXV5E9', {
+    page_location: cleanUrl(location.href),
+    page_referrer: cleanUrl(document.referrer)
+  });
   // Keep preview traffic out of the production data stream.
-  if (!['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+  if (location.hostname === 'marvelrivals.net') {
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=G-9H4TYXV5E9';

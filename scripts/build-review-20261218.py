@@ -1,17 +1,23 @@
 """Build the December review on the audited production snapshot. No network writes."""
-import hashlib, json, re, shutil, subprocess, sys
+import hashlib, os, json, re, shutil, subprocess, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-base = root / 'artifacts/MarvelRivals-unified-arcade-final-2026-12-06'
+base = Path(os.environ.get('REVIEW_BASE', root / 'artifacts/MarvelRivals-unified-arcade-final-2026-12-06'))
 content = root / 'content/review-2026-12-18'
 out = Path(sys.argv[1]).resolve()
 site = out / 'site'
 origin = 'https://marvelrivals.net'
 sha = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()
 manifest = base / 'upload-report.json'
-assert sha(manifest) == 'c6ea1e2a7ef797c50961028ee5c919e65e4e0074b94ef3b56f0a1dba9c1d72ce'
+# Freeze the input file list as well as checking each file before packaging.
+reference = root / 'artifacts/MarvelRivals-unified-arcade-final-2026-12-06/upload-report.json'
+assert sha(reference) == 'c6ea1e2a7ef797c50961028ee5c919e65e4e0074b94ef3b56f0a1dba9c1d72ce'
+def input_files(path):
+    return sorted(json.loads(path.read_text())['files'], key=lambda item: item['file'])
+assert input_files(manifest) == input_files(reference)
+notes = json.loads((content/'hero-notes.json').read_text())
 report = json.loads(manifest.read_text())
 out.mkdir(parents=True, exist_ok=False)
 for item in report['files']:
@@ -34,6 +40,41 @@ def meta(h, title, desc):
 
 def brief(h):
     return h.replace('<link rel="stylesheet" href="/static/site-shell.css', '<link rel="stylesheet" href="/static/brief-1218.css">\n<link rel="stylesheet" href="/static/site-shell.css')
+
+def hero_note(h, slug):
+    note = notes[slug]
+    patch = note["source"] == "balance"
+    source = "balancepost/20261208/41667_1322307" if patch else note["source"]
+    label = "Season 11.5 balance notes" if patch else "Official ability profile"
+    title = note["title"]
+    desc = note['heading'] + " Check the ability details, positioning decisions and match review tips for " + slug.replace('-', ' ').title() + "."
+    h = meta(brief(h), title, desc)
+    if slug == 'black-cat':
+        for name in ["CHERNOBOG'S CRYSTAL", "MENTO-FISH"]:
+            start = h.index('<h3>'+name+'</h3>')
+            end = h.index('</article>', start)
+            card = h[start:end]
+            assert 'Fortune Consumption</dt><dd>300' in card
+            card = card.replace('Fortune Consumption</dt><dd>300','Fortune Consumption</dt><dd>200')
+            card = card.replace('Slow Ratio</dt><dd>35%', 'Area Damage</dt><dd>20/s')
+            h = h[:start]+card+h[end:]
+        h = h.replace('Create a hypnosis field. Inflicts Slow, disables movement abilities, and Groundsall enemies caught within',
+                      'Create a field that deals 20 damage per second to enemies inside. The area slow was removed in Season 11.5.')
+        h = h.replace('Conjure an orb of mystical Faltine Flame to Revealand mark all nearby enemies',
+                      'Locked targets take 15 damage per second. Their reveal persists for three seconds after lock ends.')
+    elif slug == 'winter-soldier':
+        h = h.replace('Roterstern reloads automatically while the bionic arm is in action, granting Bonus Health to the Winter Soldier',
+                      'Arm abilities reload Roterstern and grant Bonus Health, capped at 100 in Season 11.5.')
+    note_html = f"""<section class="mr-brief">
+<p class="mr-date">MATCH REVIEW · DECEMBER 19, 2026</p>
+<h2>{note['heading']}</h2>
+<p>{note['body']}</p><p>{note['review']}</p>
+<p><a href="/guides/marvel-rivals-match-history#review" data-analytics-event="tracker_guide_click">Review a match</a> ·
+<a href="https://www.marvelrivals.com/{source}.html" data-analytics-event="patch_source_click" data-provider="{slug}_reference">{label} ↗</a></p>
+<p>The detailed tables below use the June 2026 archive, except where this guide cites a later change. Check the current client before relying on individual values.</p>
+</section>"""
+    assert '<section class="content-band">' in h
+    return h.replace('<section class="content-band">', note_html+'<section class="content-band">', 1)
 
 def edit(p,h):
     if p=='/':
@@ -96,6 +137,23 @@ def edit(p,h):
     elif p=='/play/last-slot/':
         h=h.replace('A Daily Marvel','A Marvel').replace('Daily Marvel','Marvel').replace('a free daily Marvel','a free Marvel').replace('A new rescue puzzle every day.','Choose a lesson or an archived rescue.').replace('THE DAILY RESCUE CHALLENGE','THE RESCUE CHALLENGE')
         h=h.replace('New daily challenges reset at 00:00 UTC.', 'The December schedule ends December 19, 2026 UTC. Lessons and past challenges remain playable.').replace('<section id="game"','<p class="deck"><a style="color:inherit" href="#challenge=learn-01&amp;v=1">Start lesson one</a> or choose an archived challenge below.</p><section id="game"')
+    elif p=='/guides/marvel-rivals-player-stats':
+        h=re.sub('<p class="answer">.*?</p>', '<p class="answer">Copy your UID from the game and use it on Tracker.gg. Confirm the profile, then choose the season and mode. If the results look wrong, <a href="#missing">check the platform and privacy message</a>.</p>', h)
+        h=re.sub('<p>Copy the UID again,.*?</p>',lambda m:(content/'lookup.html').read_text(),h)
+        assert 'Two players share' in h
+    elif p.startswith('/heroes/') and p.strip('/').split('/')[-1] in notes:
+        h=hero_note(h,p.split('/')[2])
+    if p in ('/','/news'):
+        h=h.replace('</head>','<script defer src="/static/event-calendar.js"></script></head>')
+    if p=='/':
+        h=h.replace('<section id="news" class="news">','<section id="news" class="news" data-ends="2027-01-28T09:00:00Z">')
+        h=h.replace('<a href="/news#december" data-analytics-event="event_guide_click">December event dates', '<a href="/news#december" data-ends="2027-01-28T09:00:00Z" data-analytics-event="event_guide_click">December event dates')
+        h=h.replace('Path to Doomsday ends January 14.', '<span data-ends="2027-01-14T09:00:00Z" data-past="Path to Doomsday ended January 14.">Path to Doomsday ends January 14.</span>')
+        h=h.replace('Both close at 09:00 UTC.', 'The cutoff is 09:00 UTC.')
+    if p=='/news':
+        h=h.replace('For example, <a href="/heroes/captain-america/">', 'Compare <a href="/heroes/black-cat/">Black Cat’s treasure choices</a> before and after the patch. For example, <a href="/heroes/captain-america/">')
+    if p=='/guides/heroes-guides':
+        h=h.replace('For earlier examples,', 'Practice <a href="/heroes/wolverine/">Wolverine’s landing angle</a> or <a href="/heroes/thor/">Thor’s defensive knockback</a>. For earlier examples,')
     if p in ('/','/download'):
         h=re.sub(r'<a href="https://(store.steampowered.com|store.playstation.com|www.microsoft.com|store.epicgames.com)/',r'<a data-analytics-event="official_store_click" data-provider="\1" href="https://\1/',h)
         assert h.count('official_store_click')==4
@@ -103,11 +161,10 @@ def edit(p,h):
 
 shutil.copyfile(content/'brief.css',site/'static/brief-1218.css')
 shared=site/'static/site-analytics.js'
-js=shared.read_text().replace("!['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)", "location.hostname === 'marvelrivals.net'")
-assert "location.hostname === 'marvelrivals.net'" in js
-shared.write_text(js)
+shutil.copyfile(root/'static/site-analytics.js',shared)
+shutil.copyfile(root/'static/event-calendar.js',site/'static/event-calendar.js')
 missing=site/'404.html'
-missing.write_text(missing.read_text().replace('href="/heroes/"','href="/heroes"'))
+missing.write_text(missing.read_text().replace('</head>','<meta name="robots" content="noindex"><script src="/static/site-analytics.js"></script></head>').replace('href="/heroes/"','href="/heroes"'))
 updated=[]
 for p in routes:
     f=file(p)
@@ -115,8 +172,8 @@ for p in routes:
     h=edit(p,original)
     if h!=original and p!='/download':
         updated.append(p)
-        xml=re.sub('('+re.escape(f'<loc>{origin}{p}</loc>')+r'\s*<lastmod>)2026-12-06',r'\g<1>2026-12-18',xml)
-        h=re.sub(r'("dateModified":\s*")2026-\d\d-\d\d"',r'\g<1>2026-12-18"',h)
+        xml=re.sub('('+re.escape(f'<loc>{origin}{p}</loc>')+r'\s*<lastmod>)2026-12-06',r'\g<1>2026-12-19',xml)
+        h=re.sub(r'("dateModified":\s*")2026-\d\d-\d\d"',r'\g<1>2026-12-19"',h)
     h=h.replace('href="/heroes/"','href="/heroes"').replace(origin+'/heroes/"',origin+'/heroes"').replace(origin+'/heroes/?search=',origin+'/heroes?search=')
     h=re.sub(r'<script async src="https://www.googletagmanager.com/gtag/js\?id=G-\w+"></script>\s*<script>[^<]*gtag\(\x27config\x27[^<]*</script>', '',h)
     if '/static/site-analytics.js' not in h:
@@ -127,12 +184,12 @@ for p in routes:
     for data in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>',h,re.S):
         json.loads(data)
     f.write_text(h)
-assert len(updated)==9,updated
-assert xml.count('<lastmod>2026-12-18')==len(updated)
+assert len(updated)==14,updated
+assert xml.count('<lastmod>2026-12-19')==len(updated)
 assert file('/heroes').read_bytes()==(base/'site/heroes/index.html').read_bytes()
 shutil.copyfile(file('/heroes/'),file('/heroes'))
 (site/'sitemap.xml').write_text(xml.replace(origin+'/heroes/</loc>',origin+'/heroes</loc>'))
 report.update(baseline=str(base),site=str(site),builtAt=datetime.now(timezone.utc).isoformat(),
               contentChanges=updated,files=[dict(file=f.relative_to(site).as_posix(),bytes=f.stat().st_size,sha256=sha(f)) for f in sorted(site.rglob('*')) if f.is_file()])
 (out/'upload-report.json').write_text(json.dumps(report,indent=2))
-subprocess.run([sys.executable,str(root/'scripts/archive-site.py'),str(out),'marvelrivals-20261218.zip'],check=True)
+subprocess.run([sys.executable,str(root/'scripts/archive-site.py'),str(out),'marvelrivals-20261219.zip'],check=True)

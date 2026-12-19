@@ -1,0 +1,30 @@
+{
+  "black-cat": {
+    "title": "Black Cat Guide | Mento-Fish, Crystal and Flame Orb",
+    "heading": "Which treasure is worth 200 Fortune?",
+    "body": "If a fight will stay on the objective, Mento-Fish deals 20 damage per second to enemies in its field. Its area slow was removed. If enemy control keeps cutting your escape short, keep Chernobog’s Crystal for the cleanse. Both now cost 200 Fortune, down from 300.",
+    "review": "For a moving target, Faltine Flame Orb deals 15 damage per second while locked on. The reveal lasts three seconds after lock breaks. In your replay, time how long the enemy actually stayed in the field before choosing again.",
+    "source": "balance"
+  },
+  "wolverine": {
+    "title": "Wolverine Guide | Feral Leap Timing and Escape Routes",
+    "heading": "Where will Feral Leap land?",
+    "body": "Draw a line through the first opponent in your path. If the line ends behind an enemy corner, move sideways before leaping. From the flank you can carry that opponent back toward a friendly firing lane and follow with Berserk Claw Strike.",
+    "review": "Pause the replay just before takeoff. Mark your nearest support and the first wall you can reach after landing. If neither is visible, save Undying Animal for the exposed part of the return or wait for a safer angle.",
+    "source": "20241204/41360_1198101"
+  },
+  "thor": {
+    "title": "Thor Guide | Storm Surge Positioning and Thorforce",
+    "heading": "When should you keep Storm Surge available?",
+    "body": "If an opponent is closing on your Strategist, move to their side and aim the knockback away from your teammate. A long dash straight through the fight can leave your back line exposed. Look for a wall that stops the chase close to your team.",
+    "review": "Before spending Thorforce on Awakening Rune, check whether the opposing flank is visible. Compare two fights on the same map and count how often you could respond when your support was pressured.",
+    "source": "20241123/41360_1195657"
+  },
+  "winter-soldier": {
+    "title": "Winter Soldier Guide | Bionic Hook and Bonus Health",
+    "heading": "How much protection can Ceaseless Charge give you?",
+    "body": "Season 11.5 lowered the passive’s maximum Bonus Health from 150 to 100. Once you reach the cap, another arm ability cannot stack protection above it. Keep a corner within reach before charging Bionic Hook.",
+    "review": "Aim across a friendly firing lane. If a second enemy stands behind the target, plan for both to arrive. Check the replay for a wasted follow-up at the health cap and whether you had a way back to cover.",
+    "source": "balance"
+  }
+}
